@@ -161,14 +161,13 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
     /* Scroll reveal animations using transform & opacity only */
     [data-reveal] {
-      opacity: 0;
-      transform: translateY(24px);
-      transition: opacity 550ms cubic-bezier(0.16, 1, 0.3, 1), transform 550ms cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    [data-reveal].is-visible {
       opacity: 1;
       transform: translateY(0);
+      transition: opacity 550ms cubic-bezier(0.16, 1, 0.3, 1), transform 550ms cubic-bezier(0.16, 1, 0.3, 1);
     }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
 
     /* Hero staggered entrance */
     @keyframes heroFadeUp {
@@ -243,10 +242,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
       <!-- Primary Navigation -->
       <nav aria-label="التنقل الرئيسي" class="hidden lg:flex items-center gap-gutter-xl">
-        <a href="#collections" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors duration-state-change" data-design-text-token="label-lg">المجموعات</a>
-        <a href="#products" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors duration-state-change" data-design-text-token="label-lg">القطع المميزة</a>
-        <a href="#craftsmanship" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors duration-state-change" data-design-text-token="label-lg">الحرفية والخامات</a>
-        <a href="#newsletter" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors duration-state-change" data-design-text-token="label-lg">تواصل معنا</a>
+        <a href="index.html" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors duration-state-change" data-design-text-token="label-lg">الرئيسية</a>
+        <a href="aboutUs.html" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors duration-state-change" data-design-text-token="label-lg">عن الشركة</a>
+        <a href="contact.html" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors duration-state-change" data-design-text-token="label-lg">تواصل معنا</a>
       </nav>
 
       <!-- Header Utility Actions -->
@@ -333,7 +331,19 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <!-- Left Column (7 cols in RTL): Interactive Shop-the-Room Hero Image -->
           <div class="lg:col-span-7 hero-stagger-4">
             <div class="relative rounded-lg overflow-hidden bg-light-surface-container border border-light-outline-variant">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDUMGdTiPhL8ZslxS0nZvG3fFR6PxmrKZT50EY5Bi-mWuHcCqQbBOg8LQsma9wR1zl3wykH5hKXSeoG9IlyTCB-lSAWeQjJUXcklU0jShvP6jgQJiFg1NM_KPieUo2q6Uz3jbXEqralVzbk_MuRB-xuMOMs324va3WvFQjBugwCZTk04L3_ydaSuIXs7Rxn6UK35MsD2sMj5WsJcZe8_DqTCY2A0nzg5FenYTysIIEOF41aNUHTITy9NSBF" alt="غرفة معيشة فاخرة بأريكة بوكليه كريمية وطاولة ترافرتين" class="w-full aspect-[16/10] object-cover">
+              <img id="hero-room-img" src="https://lh3.googleusercontent.com/aida/ALJJyrDia5RlmYfvqZES2muh3g66y2X4tCsT4DL8ZxfeWBJ_53rW1Ftcgh_VO4ViWikc7M706ES7Gbo6-IPLBu_IuamxiRWhntrwD3_DZUc959MKrOHgNjukBgFRnu5jb1R5Cxbx2i43qxRQ1kqs0gtVU7zGS8oIMZGUql9bnHJKlFtuQWGWpHVFHf4v1Z1kKkC7x3BAGk8qdl0FuVTucOD58ZWafbK6na5NI_GSDpok6V0auJnNpB1oZhLGqh4D" alt="غرفة معيشة فاخرة بأريكة بوكليه كريمية وطاولة ترافرتين" class="w-full aspect-[16/10] object-cover transition-all duration-surface-enter">
+
+              <!-- Hero Room Lighting Mood Switcher -->
+              <div class="absolute top-4 left-4 inline-flex items-center gap-1 p-1 rounded-full bg-light-surface-container-lowest/95 border border-light-outline-variant">
+                <button type="button" data-hero-light="day" aria-pressed="true" class="hero-light-btn inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">wb_sunny</span>
+                  <span>نهاري</span>
+                </button>
+                <button type="button" data-hero-light="evening" aria-pressed="false" class="hero-light-btn inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">nights_stay</span>
+                  <span>مسائي</span>
+                </button>
+              </div>
 
               <!-- Interactive Hotspot 1: Sofa -->
               <button type="button" aria-label="عرض تفاصيل أريكة سديم البوكليه" data-hotspot="sofa" class="hotspot-btn absolute top-[54%] right-[36%] w-8 h-8 rounded-full bg-light-surface-container-lowest text-light-primary border-2 border-light-primary flex items-center justify-center transition-transform duration-state-change hover:scale-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary">
@@ -348,15 +358,20 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               </button>
 
               <!-- Floating Shop-the-Room Popover Card -->
-              <div id="hotspot-popover" class="absolute bottom-4 right-4 left-4 sm:left-auto sm:w-80 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex items-center justify-between gap-gutter-md transition-all duration-surface-enter ease-surface-enter">
+              <div id="hotspot-popover" class="absolute bottom-4 right-4 left-4 sm:left-auto sm:w-96 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex items-center justify-between gap-gutter-md transition-all duration-surface-enter ease-surface-enter">
                 <div class="flex flex-col gap-0.5 min-w-0">
                   <span id="hotspot-tag" class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">نقطة تفاعلية في الغرفة</span>
                   <h2 id="hotspot-title" class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">أريكة سديم البوكليه</h2>
                   <span id="hotspot-price" class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">8,900 ر.س</span>
                 </div>
-                <button id="hotspot-add-btn" type="button" data-product-id="sofa-boucle" class="shrink-0 px-3.5 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-sm hover:bg-light-primary-container transition-colors duration-state-change">
-                  <span data-design-text-token="label-sm">أضف للسلة</span>
-                </button>
+                <div class="flex items-center gap-gutter-xs shrink-0">
+                  <a href="productDetails.html" class="px-3 py-2 rounded border border-light-outline-variant text-light-on-surface font-label text-label-sm hover:border-light-primary transition-colors duration-state-change">
+                    التفاصيل
+                  </a>
+                  <button id="hotspot-add-btn" type="button" data-product-id="sofa-boucle" class="px-3.5 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-sm hover:bg-light-primary-container transition-colors duration-state-change">
+                    <span data-design-text-token="label-sm">أضف للسلة</span>
+                  </button>
+                </div>
               </div>
             </div>
           </div>
@@ -384,7 +399,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <!-- Bento Card 1: Living Room (6 cols) -->
           <a href="#products" data-filter-jump="living" data-reveal data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="md:col-span-3 lg:col-span-6 group bg-light-surface-container-low rounded-md border border-light-outline-variant overflow-hidden flex flex-col transition-colors duration-state-change hover:border-light-primary">
             <div class="aspect-[16/10] overflow-hidden bg-light-surface-container">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDX_DxXIkiGwxs9AGRtBkms0k-fwfi4O47V_m2jAEMZMIFhvFkJIHIp09gHLuzDAVz-DMYia2HTW5zXEqD3JN_DBYXyBL677co-UbAaJ-ryJ-rtNovUdEy-u53xV2i39n1ldZxLUFlys0PnqP5kh3FYy0zTOjrJARBZgNLnkbtbK59uGbpDEedo08vLSY7M2jaEjSiJt6pcL4KmBVNSSrlDDNZ5_6AWSsqogL1qb0GZVXA91tA" alt="غرف المعيشة" class="w-full h-full object-cover transition-transform duration-reveal-scroll ease-reveal-scroll group-hover:scale-105">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDlDwLUtk3l7EyumhwW42yfhZ93ed2mA8nHskuYsaf2Lh2b_TVMtBJxSexEOeKShuJngtOAxkyRsZsuIfdAGt4MxfegiVtlF5m_U1eBqh5TyZ_o9eHQfywMDYcQe8KGej-fCKWk1epeEfaFE4shvU30HfLriWBk3UauGyLkpKmEfKaZRqeeB528kKHJIBSKWtNNbRG3_t6YUQ1muMwxmQeXgZrKAUQkroj85kvSWieO0Hya4Ic" alt="غرف المعيشة" class="w-full h-full object-cover transition-transform duration-reveal-scroll ease-reveal-scroll group-hover:scale-105">
             </div>
             <div class="p-gutter-lg flex items-center justify-between gap-gutter-md">
               <div class="flex flex-col gap-1">
@@ -398,7 +413,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <!-- Bento Card 2: Dining Room (6 cols) -->
           <a href="#products" data-filter-jump="dining" data-reveal data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="md:col-span-3 lg:col-span-6 group bg-light-surface-container-low rounded-md border border-light-outline-variant overflow-hidden flex flex-col transition-colors duration-state-change hover:border-light-primary">
             <div class="aspect-[16/10] overflow-hidden bg-light-surface-container">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBaCPQgofM84CEiqQnHgfpBZVcsfvuztjgeWDK2K68jlCdGACBERl4XDgSBRidwuQxuISKeIx9IKvFyjqX9PtW8HQYUBMid2Y-Txfyje5qtyM_xc_9YMr-JzN6rBBnI54tdCI0xAX16rUjcozyz1rinGmw54vfhiONkM9b92U470HR9i1yXVBiI4CWvKXpmmaX09hiQZ7tEeeVN2I02BH_ybV5pgzpXfR6kmioqyIrPwSwFxBA" alt="غرف الطعام" class="w-full h-full object-cover transition-transform duration-reveal-scroll ease-reveal-scroll group-hover:scale-105">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCETOEg3WXNXX_UIQHi12LSTdIDtLhCqyuI2l8YxTK5YRxDMuYp-hrvqM4C-YgCUOp5zrCFpE7qdgJ6G2xdfvM9vXja_i3MX_fULQelNX6s_X9Ev0qbmVl9CWEv08xS91uwEOMZSAJkl9jrCuHmgJzJeqheUs1SOb4wOXBmcz2IWKtcxXpzIzY_bwgfguxVfA5lQeSn4i1-yxyVz4WQOORsKul3UMeEi_SgB2lSBZnGSrxasns" alt="غرف الطعام" class="w-full h-full object-cover transition-transform duration-reveal-scroll ease-reveal-scroll group-hover:scale-105">
             </div>
             <div class="p-gutter-lg flex items-center justify-between gap-gutter-md">
               <div class="flex flex-col gap-1">
@@ -412,7 +427,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <!-- Bento Card 3: Bedrooms (4 cols) -->
           <a href="#products" data-filter-jump="all" data-reveal data-component-id="card-interactive-compact" data-component-type="card" data-component-variant="interactive" class="md:col-span-2 lg:col-span-4 group bg-light-surface-container-low rounded-md border border-light-outline-variant overflow-hidden flex flex-col transition-colors duration-state-change hover:border-light-primary">
             <div class="aspect-[4/3] overflow-hidden bg-light-surface-container">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDC5-q-EWiw-R-0j-J3BnStO6tqwDbpCN7t7oslgxxs6dfTzUFFR6MLlpvAE7IWeuP8BHq8zEDmJbo1z-uctdGgFAj__MudRwnVs7yDRsa2Hhp_PMViTrH6ZSKk2FAXK66EF9xOYOWqbVBkGS-QCvZ-U2QwsER0ePggsO5kcimvT3PPicVyNsZZTHqa_WaHY9ph2Fd_5XKplfsY4ydlp9MJEtZu9CILSms8Zd96V6BFftpPetJA" alt="غرف النوم" class="w-full h-full object-cover transition-transform duration-reveal-scroll ease-reveal-scroll group-hover:scale-105">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB2wXPXFijYrjrEjx1OAkAtOgc0zsR8OZeNIzqudrlCMKxNVnUOZAtwrSvHLNNt4NcjIbOwDX4MCjzwipkOaTRu7iv2IdYgxSM1wRJfZULxMj1_BGLLkLfYN73s0Q0ZiOb_EN_KYC82agYW-XEg8JnFgJJ9X6Z7gmfQ0Gk6SP7Tu_e3CkgfDZnnOYyzLMYGatC0qtZzMjSoivF_CCgfmhcMCk2o46PdJaRyBT8TH_gv2LYGpB7d" alt="غرف النوم" class="w-full h-full object-cover transition-transform duration-reveal-scroll ease-reveal-scroll group-hover:scale-105">
             </div>
             <div class="p-gutter-lg flex items-center justify-between gap-gutter-md">
               <div class="flex flex-col gap-1">
@@ -426,7 +441,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <!-- Bento Card 4: Lighting (4 cols) -->
           <a href="#products" data-filter-jump="all" data-reveal data-component-id="card-interactive-compact" data-component-type="card" data-component-variant="interactive" class="md:col-span-2 lg:col-span-4 group bg-light-surface-container-low rounded-md border border-light-outline-variant overflow-hidden flex flex-col transition-colors duration-state-change hover:border-light-primary">
             <div class="aspect-[4/3] overflow-hidden bg-light-surface-container">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCMKAJ7C_FoEIWbVST-XvE4L-779_L-gyat6SnEn_ZHx_6gVmtOHwyI4IILwLxs97V9CEhy42vo1oLHa9_dz0oZZmYrFwHU45Bo5i680xj7VVWhHDDfYVKml6ucB8GAp4onn8Ee92omkdZra1VIYCIuKw1-Jq321d0AXVNHjifzIRMvJZuUAbv-u0mG21YcFzvRRi5hERcg3_3q5K-b1TwAGSaCfw2sX-TbTeYNdDxHcX30wQ7jQg" alt="الإضاءة والتحف" class="w-full h-full object-cover transition-transform duration-reveal-scroll ease-reveal-scroll group-hover:scale-105">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCX-Qb6ekDi_EJI_RwjWH1fb59xQmpsKtJCM1NQ7sz_YiwsxDU1jsq4Iu2oKopNBZNhrRrIS5A_mxiTTZnHVrIdH25CalqiCiJJiKnhQ3wtQhramz9wzB5xbKBF79UNFsMMPiKqtWUgeurLrCDyMWVW2FVu1WNlEmESUvd3l_bOVxcvhbvDFoe43ZMQhK87dSprnz3iWxYWhv-MZ7Jvpr-i-U9aEmTN_9kb9m6JIEeMWeeHKdN0mQ" alt="الإضاءة والتحف" class="w-full h-full object-cover transition-transform duration-reveal-scroll ease-reveal-scroll group-hover:scale-105">
             </div>
             <div class="p-gutter-lg flex items-center justify-between gap-gutter-md">
               <div class="flex flex-col gap-1">
@@ -446,7 +461,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 صمّم قطعتك بأبعاد مخصصة واختَر نوع الخشب والقماش مع مهندسي أركان.
               </p>
             </div>
-            <a href="#craftsmanship" class="inline-flex items-center justify-between px-gutter-md py-3 rounded bg-light-primary-container text-light-on-primary font-label text-label-lg hover:bg-light-secondary transition-colors duration-state-change">
+            <a href="index.html" class="inline-flex items-center justify-between px-gutter-md py-3 rounded bg-light-primary-container text-light-on-primary font-label text-label-lg hover:bg-light-secondary transition-colors duration-state-change">
               <span data-design-text-token="label-lg">استكشف الخامات</span>
               <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
             </a>
@@ -456,11 +471,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       </div>
     </section>
 
-    <!-- INTERACTIVE FEATURED PRODUCTS GRID -->
+    <!-- INTERACTIVE FEATURED PRODUCTS SLIDER -->
     <section id="products" class="py-section-sm lg:py-section-lg border-b border-light-outline-variant bg-light-surface-container-low">
       <div class="max-w-[1440px] mx-auto px-5 lg:px-page-margin">
 
-        <!-- Section Header + Filter Bar -->
+        <!-- Section Header + Filter Bar + Slider Controls -->
         <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-lg mb-gutter-xl" data-reveal>
           <div class="flex flex-col gap-gutter-xs">
             <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">02 / مختارات هذا الموسم</span>
@@ -484,21 +499,39 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               </button>
             </div>
 
-            <!-- Sort Select -->
+            <!-- Sort & Slider Arrows -->
             <div class="flex items-center gap-gutter-sm">
-              <span class="material-symbols-outlined text-[18px] text-light-outline" aria-hidden="true">tune</span>
+              <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant" aria-hidden="true">tune</span>
               <select id="sort-select" aria-label="ترتيب المنتجات" class="rounded bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-on-surface py-2 pr-3 pl-8 focus:border-light-primary focus:ring-0">
                 <option value="featured">الأكثر مبيعاً</option>
                 <option value="price-asc">السعر: من الأقل للأعلى</option>
                 <option value="price-desc">السعر: من الأعلى للأقل</option>
               </select>
+
+              <div class="flex items-center gap-gutter-xs pr-2 border-r border-light-outline-variant">
+                <button id="slider-prev" type="button" aria-label="القطع السابقة" class="w-10 h-10 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface flex items-center justify-center hover:border-light-primary hover:bg-light-surface-container transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">chevron_right</span>
+                </button>
+                <button id="slider-next" type="button" aria-label="القطع التالية" class="w-10 h-10 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface flex items-center justify-center hover:border-light-primary hover:bg-light-surface-container transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">chevron_left</span>
+                </button>
+              </div>
             </div>
           </div>
         </div>
 
-        <!-- 4-Column Product Grid (12-col sub-division: 3 cols each on desktop) -->
-        <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+        <!-- Horizontal Snap-Scroll Product Slider -->
+        <div id="product-grid" class="flex overflow-x-auto snap-x snap-mandatory scroll-smooth no-scrollbar gap-gutter-lg pb-2 items-stretch">
           <!-- Rendered dynamically by JS for instant filtering, sorting, swatches, wishlist & quick-view -->
+        </div>
+
+        <!-- Slider Status Bar -->
+        <div class="mt-gutter-md flex items-center justify-between text-light-on-surface-variant">
+          <span id="slider-count-label" class="font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">6 قطع متاحة</span>
+          <a href="productDetails.html" class="inline-flex items-center gap-1 font-label text-label-sm text-light-primary hover:text-light-secondary transition-colors duration-state-change">
+            <span>استكشف تفاصيل القطعة المميزة</span>
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_back</span>
+          </a>
         </div>
 
       </div>
@@ -544,11 +577,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               </p>
               <div class="grid grid-cols-2 gap-gutter-md pt-gutter-xs">
                 <div class="flex flex-col">
-                  <span class="font-label text-label-sm text-light-outline" data-design-text-token="label-sm">المصدر</span>
+                  <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">المصدر</span>
                   <span id="mat-origin" class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">غابات أمريكا الشمالية</span>
                 </div>
                 <div class="flex flex-col">
-                  <span class="font-label text-label-sm text-light-outline" data-design-text-token="label-sm">التشطيب</span>
+                  <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">التشطيب</span>
                   <span id="mat-finish" class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">زيت طبيعي غير لامع</span>
                 </div>
               </div>
@@ -558,7 +591,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <!-- Left 6 Cols: Craftsmanship Workshop Visual -->
           <div class="lg:col-span-6" data-reveal>
             <div class="rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDuzpfHG6I-UIQ2imLB7lUQxSDkLx29fN1MRnFUEkmnmW5oCbr3DlH__1-MPRwIDUWrhrgEoHh_nnxkk651Qku6Xw4XEMKhR6f8ei1G8fsdDvjNTKD9FLBOsbBpAXdf36l1lADIf8nVNimw0no5zn1lGpn3RviMZaT6E4oX8gADr-GQCjyCUGn_AlgoPyYxURNaeqJbM6B7BKlLR-2HjITdL6tHMurlJht4YEhBGofGpXwg8wsNk85mXw" alt="حرفي يشكل وصلة خشب جوز يدوياً في ورشة أركان" class="w-full aspect-[3/2] object-cover">
+              <img id="mat-img" src="https://lh3.googleusercontent.com/aida/ALJJyrBys5NtjVDzXDUN-seyvVnz0Dj41yD2SpEHWq70jaHlTg6qf0gUTRJtZzmtEhm_D1RzTXWdPym6WtdU92jq8Eaa25RrKGG_h0dTtOQ0uYhs9odWUMlfQOYjHCTSatlVPEp2yC2E2jhKbsLnf0K4WntIc1H_YH4w3FrP4aZhXQ0kD4sp8Ex5pmEmiBQYtpS7cIo70qOGqlqim118K9sINz19ZHLuIp4sT2PAR3F-sR8Sp6R0VyKOXqoETA" alt="حرفي يشكل وصلة خشب جوز يدوياً في ورشة أركان" class="w-full aspect-[3/2] object-cover transition-opacity duration-300">
             </div>
           </div>
 
@@ -648,19 +681,15 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     </div>
 
     <nav aria-label="روابط التنقل السريع" class="p-gutter-lg flex flex-col gap-gutter-sm">
-      <a href="#collections" class="nav-drawer-link flex items-center justify-between px-gutter-md py-3 rounded-md bg-light-surface-container-low hover:bg-light-surface-container text-light-on-surface font-title text-title-md transition-colors duration-state-change">
-        <span data-design-text-token="title-md">المجموعات</span>
+      <a href="index.html" class="nav-drawer-link flex items-center justify-between px-gutter-md py-3 rounded-md bg-light-surface-container-low hover:bg-light-surface-container text-light-on-surface font-title text-title-md transition-colors duration-state-change">
+        <span data-design-text-token="title-md">الرئيسية</span>
         <span class="material-symbols-outlined text-[18px] text-light-outline" aria-hidden="true">arrow_back</span>
       </a>
-      <a href="#products" class="nav-drawer-link flex items-center justify-between px-gutter-md py-3 rounded-md bg-light-surface-container-low hover:bg-light-surface-container text-light-on-surface font-title text-title-md transition-colors duration-state-change">
-        <span data-design-text-token="title-md">القطع المميزة</span>
+      <a href="aboutUs.html" class="nav-drawer-link flex items-center justify-between px-gutter-md py-3 rounded-md bg-light-surface-container-low hover:bg-light-surface-container text-light-on-surface font-title text-title-md transition-colors duration-state-change">
+        <span data-design-text-token="title-md">عن الشركة</span>
         <span class="material-symbols-outlined text-[18px] text-light-outline" aria-hidden="true">arrow_back</span>
       </a>
-      <a href="#craftsmanship" class="nav-drawer-link flex items-center justify-between px-gutter-md py-3 rounded-md bg-light-surface-container-low hover:bg-light-surface-container text-light-on-surface font-title text-title-md transition-colors duration-state-change">
-        <span data-design-text-token="title-md">الحرفية والخامات</span>
-        <span class="material-symbols-outlined text-[18px] text-light-outline" aria-hidden="true">arrow_back</span>
-      </a>
-      <a href="#newsletter" class="nav-drawer-link flex items-center justify-between px-gutter-md py-3 rounded-md bg-light-surface-container-low hover:bg-light-surface-container text-light-on-surface font-title text-title-md transition-colors duration-state-change">
+      <a href="contact.html" class="nav-drawer-link flex items-center justify-between px-gutter-md py-3 rounded-md bg-light-surface-container-low hover:bg-light-surface-container text-light-on-surface font-title text-title-md transition-colors duration-state-change">
         <span data-design-text-token="title-md">تواصل معنا</span>
         <span class="material-symbols-outlined text-[18px] text-light-outline" aria-hidden="true">arrow_back</span>
       </a>
@@ -705,7 +734,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <span id="cart-subtotal" class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">0 ر.س</span>
     </div>
     <button id="btn-checkout" type="button" class="w-full py-3.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
-      <span data-design-text-token="label-lg">إتمام الطلب</span>
+      <span data-design-text-token="label-lg"><a href="checkout.html">اتمام الطلب</a></span>
+      
     </button>
   </div>
 </aside>
@@ -746,7 +776,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   <span id="toast-msg" class="font-label text-label-lg" data-design-text-token="label-lg"></span>
 </div>
 
-<script data-stitch-original-script="a271714025f699cf===../../images/prod_sofa_boucle.jpg|||ac6a959b060e6d9c===../../images/prod_chair_walnut.jpg|||a36a3399f79d0b55===../../images/prod_table_travertine.jpg|||8c4533197a19c6d0===../../images/prod_console_oak.jpg">
+<script data-stitch-original-script="036577f04a19c144===../../images/prod_sofa_boucle.jpg|||25819ee188d28b34===../../images/prod_chair_walnut.jpg|||393d80a7d8c15b21===../../images/prod_table_travertine.jpg|||bc38e15efcc12602===../../images/prod_console_oak.jpg|||459f9c68d0e19d1d===../../images/cat_bedroom.jpg|||2f260cb5b1508720===../../images/cat_lighting.jpg|||599860585b71e216===../../images/craft_workshop.jpg|||393d80a7d8c15b21===../../images/prod_table_travertine.jpg|||bdc35c96c539b8f5===../../images/prod_sofa_detail_joinery.jpg">
 (function () {
   // 1. Product Catalog Data
   const PRODUCTS = [
@@ -756,7 +786,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       category: 'living',
       categoryLabel: 'غرف المعيشة',
       price: 8900,
-      image: 'https://lh3.googleusercontent.com/aida/ALJJyrB0hPCRISDnApRN_z-9MJqsx7l6prLGxBoWtzaGBG_CsNZWHirBTNGQ-b_pmw9_7us9U9mx-a7ccSr2M8v4gQ5YKHd5Ah_QE3YQm7xnv2Gna_01lKtYEmPJkn-IwMiIOed73XTUc6Kv1MvkbYa1PEKbqfu0gpFKdQTo9pBwyAjwtaeBenUf0t3lBXP3PypJfBP2VhXCjOZoE-ODtTA1usYR-5SQB2LDoO7F3vMdEf2-FGe01PAtHyzjFjgT',
+      image: 'https://lh3.googleusercontent.com/aida/ALJJyrB5IsrEetwpHQAJ1ZavqtfRR7JTxerwE9jcH2WOoN54FFtYovCc99CXVja3GYegTs7tL-SytNg47RYmKMAJbS4AWja9w36IwkG2sx3G4IYhUlrmnwMoh68_IGlVop97NDNl9moMqRANVe6XYVcB763bdwXlQTxBxvMdWdPOD1dtr8yAbZHRjVovcYAzqDeSKnduZJgvD3MrdkaENvHPIpdtGZhDIA6W3gFwBpWKB1mimzoBLq4PzW6ABoGi',
       dims: '235 × 98 × 76 CM',
       desc: 'أريكة ثلاثية منحنية مكسوة بنسيج البوكليه البلجيكي الفاخر مع أرجل من خشب الجوز الأمريكي الصلب.',
       swatches: [
@@ -772,7 +802,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       category: 'dining',
       categoryLabel: 'غرف الطعام',
       price: 2450,
-      image: 'https://lh3.googleusercontent.com/aida/ALJJyrBeVLpzIN412zMd3LHRloSxQ6Aky1vXrJeOR5H5BALqudO0JIXl7LEU-LDH3LBtWHXmC4nAU2u4BV2An2k89acUPnmp-ecBKKizTIyos2ifnH5_LiK_qvg85OmB_JJ8jI0Gn4lW_dMPcW-Q2KgXiYohCaRVNebL1-mo3tfFerpTyQPDP91E-gEzci_mjAcIP2AP2jCnlH5FFnj0aOak4M3sklY9VyHe3C1BAkN2dlR98LcXXJTNQksK2S6s-g',
+      image: 'https://lh3.googleusercontent.com/aida/ALJJyrCzmrocLRUhjZdmirv8Eud58afKozrhAvJzkoIHD11EX081N7mWVEj_0xw33AOZDswLt7G4VCJ8QZXtZH6LbFEzE3PSIBSfRFZVy-TFQVNuhJr2ioELbSDoJDaoIUopXBXPUtEI5lc87pEjVwG2Yuhmtz6ErmQidXGv5_BDYNUOV-rXMt7Yx2po_HOQAIzv3Kh2Tdu3mu2Ac2SOtwL8Pl1zxG2dPDRy3hoVRK_Fz3vWAu0fY-8kbluIUjUnpA',
       dims: '58 × 54 × 79 CM',
       desc: 'هيكل منحوت من خشب الجوز الطبيعي بتعشيق يدوي مع مقعد من الحبال الورقية الدنماركية المنسوجة.',
       swatches: [
@@ -787,7 +817,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       category: 'living',
       categoryLabel: 'غرف المعيشة',
       price: 4800,
-      image: 'https://lh3.googleusercontent.com/aida/ALJJyrA4_yDIfAQ7XpCeGJodmc8mLB77jxqrgFEoL1I1_31Jm4sDr70nkhrY_0pdp4TnQ2LC74laBqN3GM1zCfqBmacSx7GDgtT_lwjB2jQ-bwTbqI51cQcV4VHrYaJq4LkcYSy28F819JS2pHYMHc-kqfK7j-Gxdm-Lix6n276suxre7y-E5ZLJogGjVpJolUZhs8_38XNJd1yakIsUVshCNZTwJw0KE6QANtSRJpbmoY5hU6uWw_vGlBv3HFXq5Cc03Q',
+      image: 'https://lh3.googleusercontent.com/aida/ALJJyrD1P_uzDDyZchQiJM0GI2t0jqIBkfAkL9GW6YfXAVVZHrlTSCSSr2wwge6lOQNLShvz0Kqbu469BJudNFXKph2Ua8BE1vVJ_0kOCBLhGN1rFIT7kwz93_pcy-GeYC11cq6xpojoBDOnaftoWn4S4Dws4rqnLpSo6B3d4JCi3BcQdNnIXm_xxfRtfMVC1UtlS2rgNSFrtQnPwFdSP8jwWtQzsWPTaV-ODRO862kMuaoPgfrXW06yRSqj6fE2ITN1qQ',
       dims: '110 × 110 × 36 CM',
       desc: 'طاولة قهوة دائرية من حجر الترافرتين الإيطالي الطبيعي بقاعدة أسطوانية مخددة مصقولة.',
       swatches: [
@@ -802,7 +832,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       category: 'storage',
       categoryLabel: 'التخزين والكونسول',
       price: 6200,
-      image: 'https://lh3.googleusercontent.com/aida/ALJJyrBPMTHfnYN-ZMlRANsR2L7YWIt9mhKwniobBjYcLDcLRCyt4P8MgkyJJWRnQCU8Y9b_iwW1Wk_Tq_y7SAT8sPncFt3NkskxzgV3G_2hP0_bfq6OnW8DPzVSwa6Aty78wkcNLC3br8O7AsgiP1lVxYdKSccAMqKEonp8SLuMThdkaO55U9QnSA0gUpkJeGPondOLIpkHRkm2uATSU1uqVfIx6T0KoMBKSoBa3fImCckgDLyOgy_n1mUTHVU1',
+      image: 'https://lh3.googleusercontent.com/aida/ALJJyrDr4nvjT-w0kpVM_MnzSjQ0UYoaMmN8Pt56XL-ypMKDa8i7iVcE1sP82k5xKp4bZipg455etTlSGq2uJttNGn0UIg0Q9-0_lRZc3T3apPEJbEFhfZBP2W--2AuMLfADS-7aVhLDM84fMHRIwwmSetokyW-O1KecpgKhVA-ccKJbzOIoDhrfM_fqYMaWBK5ljQN822YQ_d-QFQ96mXQTizhRMZXqBTo_SwSkI25UoNKWBQoXCX0WFbjCNIP5',
       dims: '180 × 45 × 78 CM',
       desc: 'وحدة تخزين جانبية بشرائح خشب البلوط المصمت ومقابض نحاسية مصقولة مع إغلاق هادئ.',
       swatches: [
@@ -810,6 +840,36 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         { name: 'جوز مدخن', tokenClass: 'bg-light-primary' }
       ],
       badge: null
+    },
+    {
+      id: 'bed-oasis',
+      title: 'سرير لينن الواحة',
+      category: 'living',
+      categoryLabel: 'غرف النوم',
+      price: 11400,
+      image: 'https://lh3.googleusercontent.com/aida/ALJJyrB2wXPXFijYrjrEjx1OAkAtOgc0zsR8OZeNIzqudrlCMKxNVnUOZAtwrSvHLNNt4NcjIbOwDX4MCjzwipkOaTRu7iv2IdYgxSM1wRJfZULxMj1_BGLLkLfYN73s0Q0ZiOb_EN_KYC82agYW-XEg8JnFgJJ9X6Z7gmfQ0Gk6SP7Tu_e3CkgfDZnnOYyzLMYGatC0qtZzMjSoivF_CCgfmhcMCk2o46PdJaRyBT8TH_gv2LYGpB7d',
+      dims: '210 × 190 × 105 CM',
+      desc: 'إطار سرير منخفض من خشب البلوط الأوروبي مع لوح رأسي مبطن بكتان بلجيكي طبيعي.',
+      swatches: [
+        { name: 'كتان رملي', tokenClass: 'bg-light-surface-container-highest' },
+        { name: 'بلوط طبيعي', tokenClass: 'bg-light-primary-container' }
+      ],
+      badge: 'جديد'
+    },
+    {
+      id: 'lamp-travertine',
+      title: 'مصباح ترافرتين المعماري',
+      category: 'storage',
+      categoryLabel: 'الإضاءة والتحف',
+      price: 1850,
+      image: 'https://lh3.googleusercontent.com/aida/ALJJyrCX-Qb6ekDi_EJI_RwjWH1fb59xQmpsKtJCM1NQ7sz_YiwsxDU1jsq4Iu2oKopNBZNhrRrIS5A_mxiTTZnHVrIdH25CalqiCiJJiKnhQ3wtQhramz9wzB5xbKBF79UNFsMMPiKqtWUgeurLrCDyMWVW2FVu1WNlEmESUvd3l_bOVxcvhbvDFoe43ZMQhK87dSprnz3iWxYWhv-MZ7Jvpr-i-U9aEmTN_9kb9m6JIEeMWeeHKdN0mQ',
+      dims: '38 × 38 × 54 CM',
+      desc: 'مصباح طاولة بقاعدة منحوتة من حجر الترافرتين ومظلة كتان دافئة تمنح إضاءة هادئة.',
+      swatches: [
+        { name: 'ترافرتين ونحاس', tokenClass: 'bg-light-secondary' },
+        { name: 'رملي فاتح', tokenClass: 'bg-light-surface-variant' }
+      ],
+      badge: 'إصدار محدود'
     }
   ];
 
@@ -820,21 +880,24 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       code: 'FSC-CERTIFIED',
       desc: 'يتميز بعروقه العميقة الدافئة وصلابته العالية، ويُشطّب يدوياً بزيوت نباتية غير لامعة تحافظ على ملمس الخشب الطبيعي وتقاوم البقع.',
       origin: 'غابات أمريكا الشمالية',
-      finish: 'زيت طبيعي غير لامع'
+      finish: 'زيت طبيعي غير لامع',
+      image: 'https://lh3.googleusercontent.com/aida/ALJJyrBys5NtjVDzXDUN-seyvVnz0Dj41yD2SpEHWq70jaHlTg6qf0gUTRJtZzmtEhm_D1RzTXWdPym6WtdU92jq8Eaa25RrKGG_h0dTtOQ0uYhs9odWUMlfQOYjHCTSatlVPEp2yC2E2jhKbsLnf0K4WntIc1H_YH4w3FrP4aZhXQ0kD4sp8Ex5pmEmiBQYtpS7cIo70qOGqlqim118K9sINz19ZHLuIp4sT2PAR3F-sR8Sp6R0VyKOXqoETA'
     },
     travertine: {
       title: 'رخام الترافرتين الإيطالي',
       code: 'QUARRY-TIVOLI',
       desc: 'حجر جيري طبيعي يتشكل عبر آلاف السنين، يتميز بمساماته العضوية الدقيقة ودرجاته الرملية الدافئة التي تمنح كل طاولة بصمة فريدة.',
       origin: 'تيفولي، إيطاليا',
-      finish: 'صقل غير لامع (Honed)'
+      finish: 'صقل غير لامع (Honed)',
+      image: 'https://lh3.googleusercontent.com/aida/ALJJyrD1P_uzDDyZchQiJM0GI2t0jqIBkfAkL9GW6YfXAVVZHrlTSCSSr2wwge6lOQNLShvz0Kqbu469BJudNFXKph2Ua8BE1vVJ_0kOCBLhGN1rFIT7kwz93_pcy-GeYC11cq6xpojoBDOnaftoWn4S4Dws4rqnLpSo6B3d4JCi3BcQdNnIXm_xxfRtfMVC1UtlS2rgNSFrtQnPwFdSP8jwWtQzsWPTaV-ODRO862kMuaoPgfrXW06yRSqj6fE2ITN1qQ'
     },
     boucle: {
       title: 'نسيج البوكليه البلجيكي',
       code: 'OEKO-TEX 100',
       desc: 'نسيج كثيف من خيوط الصوف والقطن الملتفة يمنح ملمساً غنياً ومقاومة عالية للاحتكاك، مع معالجة لطيفة طاردة للسوائل.',
       origin: 'فلاندرز، بلجيكا',
-      finish: 'نسج يدوي كثيف'
+      finish: 'نسج يدوي كثيف',
+      image: 'https://lh3.googleusercontent.com/aida/ALJJyrCvn9uvCl6T5v7hBGAMnHDd6yV0wKzWVvL5Gr7yTtHWzR0LShr0Sn58IVRDvt6f_K5FZAL6u3SXAXMGoO2ecNa06xwKKEogvAJkzH0JhLezfa4OS1LVL4UsMkWSrN8JlFNLAtr6mnACmae4_t8RO8knu5VuX2qzDA4Em7X0JBLR9XCf0X13SSOnykqULbSf6USb9tgytTKHev4ekMWL8ofGyXRJ1SB4q4-Cia9MkiMYOdyfiZe9XDfF8hJuIzPLZe_2PBQ'
     }
   };
 
@@ -885,9 +948,12 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     if (activeSort === 'price-asc') list = [...list].sort((a, b) => a.price - b.price);
     if (activeSort === 'price-desc') list = [...list].sort((a, b) => b.price - a.price);
 
+    const countLabel = document.getElementById('slider-count-label');
+    if (countLabel) countLabel.textContent = `${list.length} قطع متاحة`;
+
     if (list.length === 0) {
       productGrid.innerHTML = `
-        <div class="col-span-full py-12 text-center bg-light-surface-container-lowest rounded-md border border-light-outline-variant">
+        <div class="w-full py-12 text-center bg-light-surface-container-lowest rounded-md border border-light-outline-variant">
           <p class="font-title text-title-lg text-light-on-surface">لا توجد قطع مطابقة لبحثك</p>
           <p class="font-body text-body-sm text-light-on-surface-variant mt-1">جرّب اختيار تصنيف آخر أو مسح البحث.</p>
         </div>
@@ -912,11 +978,13 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           data-component-id="card-action"
           data-component-type="card"
           data-component-variant="action"
-          class="group bg-light-surface-container-lowest rounded-md border border-light-outline-variant overflow-hidden flex flex-col justify-between transition-colors duration-state-change hover:border-light-primary"
+          class="shrink-0 w-[85%] sm:w-[48%] lg:w-[calc(25%-18px)] snap-start group bg-light-surface-container-lowest rounded-md border border-light-outline-variant overflow-hidden flex flex-col justify-between transition-colors duration-state-change hover:border-light-primary"
         >
           <div>
             <div class="relative aspect-square bg-light-surface-container-low overflow-hidden">
-              <img src="${p.image}" alt="${p.title}" class="w-full h-full object-cover transition-transform duration-reveal-scroll ease-reveal-scroll group-hover:scale-105" />
+              <a href="productDetails.html" class="block w-full h-full">
+                <img src="${p.image}" alt="${p.title}" class="w-full h-full object-cover transition-transform duration-reveal-scroll ease-reveal-scroll group-hover:scale-105" />
+              </a>
               ${p.badge ? `<span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-on-surface">${p.badge}</span>` : ''}
               <button
                 type="button"
@@ -1088,9 +1156,33 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   });
 
   document.getElementById('btn-checkout').addEventListener('click', () => {
-    if (cart.length === 0) return;
-    showToast('تم إرسال طلبك بنجاح! سيتواصل معك فريق أركان لتنسيق الموعد.');
-    closeCart();
+    window.location.href = '../checkout/Checkout.html';
+  });
+
+  // Slider Prev / Next Controls (RTL-aware)
+  document.getElementById('slider-next').addEventListener('click', () => {
+    productGrid.scrollBy({ left: -340, behavior: 'smooth' });
+  });
+  document.getElementById('slider-prev').addEventListener('click', () => {
+    productGrid.scrollBy({ left: 340, behavior: 'smooth' });
+  });
+
+  // Hero Lighting Mood Switcher
+  const heroRoomImg = document.getElementById('hero-room-img');
+  document.querySelectorAll('.hero-light-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const isEvening = btn.dataset.heroLight === 'evening';
+      if (heroRoomImg) {
+        heroRoomImg.style.filter = isEvening ? 'sepia(0.18) brightness(0.91) contrast(1.06)' : 'none';
+      }
+      document.querySelectorAll('.hero-light-btn').forEach(b => {
+        const active = b === btn;
+        b.setAttribute('aria-pressed', active ? 'true' : 'false');
+        b.className = active
+          ? 'hero-light-btn inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors duration-state-change'
+          : 'hero-light-btn inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm transition-colors duration-state-change';
+      });
+    });
   });
 
   // Search toggle
@@ -1262,6 +1354,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       document.getElementById('mat-desc').textContent = m.desc;
       document.getElementById('mat-origin').textContent = m.origin;
       document.getElementById('mat-finish').textContent = m.finish;
+      const matImg = document.getElementById('mat-img');
+      if (matImg && m.image) matImg.src = m.image;
     });
   });
 
