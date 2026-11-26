@@ -1,0 +1,864 @@
+<!DOCTYPE html><html lang="ar" dir="rtl" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>أريكة سديم البوكليه — أركان</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="89dce122df3be43c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#432714',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#5C3D28',
+        'light-on-primary-container': '#D4A88D',
+        'light-secondary': '#994625',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE956D',
+        'light-on-secondary-container': '#762C0C',
+        'light-tertiary': '#0F3236',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#28494D',
+        'light-on-tertiary-container': '#95B7BC',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF9F4',
+        'light-on-background': '#1C1C19',
+        'light-surface': '#FCF9F4',
+        'light-surface-dim': '#DCDAD5',
+        'light-surface-bright': '#FCF9F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3EE',
+        'light-surface-container': '#F0EDE9',
+        'light-surface-container-high': '#EBE8E3',
+        'light-surface-container-highest': '#E5E2DD',
+        'light-on-surface': '#1C1C19',
+        'light-surface-variant': '#F1DFD6',
+        'light-on-surface-variant': '#50443E',
+        'light-outline': '#82746D',
+        'light-outline-variant': '#D4C3BA',
+        'light-inverse-surface': '#31302D',
+        'light-inverse-on-surface': '#F3F0EB',
+        'light-inverse-primary': '#EBBDA1',
+        'dark-primary': '#EBBDA1',
+        'dark-on-primary': '#462A16',
+        'dark-primary-container': '#5C3D28',
+        'dark-on-primary-container': '#D4A88D',
+        'dark-secondary': '#FFB59A',
+        'dark-on-secondary': '#5B1B00',
+        'dark-secondary-container': '#7A2F10',
+        'dark-on-secondary-container': '#FF9B76',
+        'dark-tertiary': '#AACDD1',
+        'dark-on-tertiary': '#123539',
+        'dark-tertiary-container': '#28494D',
+        'dark-on-tertiary-container': '#95B7BC',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131411',
+        'dark-on-background': '#E5E2DD',
+        'dark-surface': '#131411',
+        'dark-surface-dim': '#131411',
+        'dark-surface-bright': '#3A3936',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1C1C19',
+        'dark-surface-container': '#20201D',
+        'dark-surface-container-high': '#2A2A27',
+        'dark-surface-container-highest': '#353532',
+        'dark-on-surface': '#E5E2DD',
+        'dark-surface-variant': '#50443E',
+        'dark-on-surface-variant': '#D4C3BA',
+        'dark-outline': '#9C8E86',
+        'dark-outline-variant': '#50443E',
+        'dark-inverse-surface': '#E5E2DD',
+        'dark-inverse-on-surface': '#31302D',
+        'dark-inverse-primary': '#795740',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Cairo"', 'sans-serif'],
+        'headline': ['"Cairo"', 'sans-serif'],
+        'title': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'body': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'label': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '68px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '42px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '52px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '42px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '320ms',
+        'reveal-scroll': '500ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'reveal-scroll': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'reveal-scroll': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'surface-exit': 'cubic-bezier(0.4, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700&amp;family=IBM+Plex+Mono:wght@500&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+
+    [data-reveal] {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 500ms cubic-bezier(0.16, 1, 0.3, 1), transform 500ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    [data-reveal].is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      [data-reveal] {
+        transition: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+
+<div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Top Announcement Strip -->
+  <div class="bg-light-primary text-light-on-primary border-b border-light-primary-container">
+    <div class="max-w-[1440px] mx-auto px-5 lg:px-page-margin py-2 flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-[16px]" aria-hidden="true">local_shipping</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">توصيل وتركيب مجاني للطلبات فوق 3,500 ر.س داخل المملكة</span>
+      </div>
+      <div class="hidden sm:flex items-center gap-gutter-lg">
+        <span class="font-mono text-mono-sm opacity-80" data-design-text-token="mono-sm">ARKAN ATELIER • 2026</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Architectural Header (Shell Parity with Home) -->
+  <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-[1440px] mx-auto px-5 lg:px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+      <!-- Brand Mark & Mobile/Tablet Menu Trigger -->
+      <div class="flex items-center gap-gutter-sm">
+        <button id="btn-nav-open" type="button" aria-label="فتح قائمة التنقل" aria-controls="nav-drawer" aria-expanded="false" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface transition-colors duration-state-change hover:bg-light-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+        </button>
+
+        <a href="../home/Home.html" class="flex items-center gap-gutter-sm group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded">
+          <span class="w-9 h-9 rounded bg-light-primary text-light-on-primary flex items-center justify-center font-headline text-title-lg transition-transform duration-state-change group-hover:scale-105" data-design-text-token="title-lg">أ</span>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-light-on-surface leading-none" data-design-text-token="title-lg">أركان</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tracking-wider" data-design-text-token="mono-sm">ARKAN</span>
+          </div>
+        </a>
+      </div>
+
+      <!-- Primary Navigation -->
+      <nav aria-label="التنقل الرئيسي" class="hidden lg:flex items-center gap-gutter-xl">
+        <a href="../home/Home.html#collections" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors duration-state-change" data-design-text-token="label-lg">المجموعات</a>
+        <a href="../home/Home.html#products" class="font-label text-label-lg text-light-secondary transition-colors duration-state-change" data-design-text-token="label-lg">القطع المميزة</a>
+        <a href="../home/Home.html#craftsmanship" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors duration-state-change" data-design-text-token="label-lg">الحرفية والخامات</a>
+        <a href="../home/Home.html#newsletter" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors duration-state-change" data-design-text-token="label-lg">تواصل معنا</a>
+      </nav>
+
+      <!-- Header Utility Actions -->
+      <div class="flex items-center gap-gutter-sm">
+        <button id="btn-wishlist-header" type="button" aria-label="قائمة المفضلة" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface transition-colors duration-state-change hover:bg-light-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">favorite</span>
+          <span id="wishlist-count-badge" class="hidden absolute -top-1 -left-1 w-5 h-5 rounded-full bg-light-secondary text-light-on-secondary font-mono text-mono-sm flex items-center justify-center tabular-nums" data-design-text-token="mono-sm">0</span>
+        </button>
+
+        <button id="btn-cart-open" type="button" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary active:scale-95">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">shopping_bag</span>
+          <span class="hidden sm:inline" data-design-text-token="label-lg">السلة</span>
+          <span id="cart-count-badge" class="px-2 py-0.5 rounded-full bg-light-primary-container text-light-on-primary font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">1</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+
+    <!-- BREADCRUMB STRIP -->
+    <div class="border-b border-light-outline-variant bg-light-surface-container-low">
+      <div class="max-w-[1440px] mx-auto px-5 lg:px-page-margin py-3 flex items-center justify-between gap-gutter-md">
+        <nav aria-label="مسار التنقل" class="flex items-center gap-gutter-sm font-label text-label-sm text-light-on-surface-variant">
+          <a href="../home/Home.html" class="hover:text-light-primary transition-colors duration-state-change">الرئيسية</a>
+          <span class="material-symbols-outlined text-[14px]" aria-hidden="true">chevron_left</span>
+          <a href="../home/Home.html#products" class="hover:text-light-primary transition-colors duration-state-change">غرف المعيشة</a>
+          <span class="material-symbols-outlined text-[14px]" aria-hidden="true">chevron_left</span>
+          <span class="text-light-on-surface font-semibold" data-design-text-token="label-sm">أريكة سديم البوكليه</span>
+        </nav>
+        <span class="hidden sm:inline font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">SKU: ARK-SOF-014</span>
+      </div>
+    </div>
+
+    <!-- PRODUCT DETAIL HERO: 12-Column Architectural Split -->
+    <section class="py-section-sm lg:py-12 border-b border-light-outline-variant bg-light-surface">
+      <div class="max-w-[1440px] mx-auto px-5 lg:px-page-margin">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- Right 7 Columns (RTL): Multi-Angle Interactive Gallery -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <div class="relative rounded-lg overflow-hidden bg-light-surface-container-low border border-light-outline-variant group">
+              <img id="main-gallery-img" src="https://lh3.googleusercontent.com/aida/ALJJyrB0hPCRISDnApRN_z-9MJqsx7l6prLGxBoWtzaGBG_CsNZWHirBTNGQ-b_pmw9_7us9U9mx-a7ccSr2M8v4gQ5YKHd5Ah_QE3YQm7xnv2Gna_01lKtYEmPJkn-IwMiIOed73XTUc6Kv1MvkbYa1PEKbqfu0gpFKdQTo9pBwyAjwtaeBenUf0t3lBXP3PypJfBP2VhXCjOZoE-ODtTA1usYR-5SQB2LDoO7F3vMdEf2-FGe01PAtHyzjFjgT" alt="أريكة سديم البوكليه — الواجهة الأمامية" class="w-full aspect-[4/3] object-cover transition-transform duration-surface-enter ease-surface-enter" data-stitch-original-src="a271714025f699cf===../../images/prod_sofa_boucle.jpg">
+              <span class="absolute top-4 right-4 px-3 py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">الأكثر طلباً</span>
+
+              <button id="btn-zoom-toggle" type="button" aria-label="تكبير الصورة" class="absolute bottom-4 left-4 w-10 h-10 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface flex items-center justify-center hover:bg-light-surface-container transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">zoom_in</span>
+              </button>
+            </div>
+
+            <!-- 4-Column Thumbnail Strip -->
+            <div class="grid grid-cols-4 gap-gutter-md">
+              <button type="button" data-thumb="../../images/prod_sofa_boucle.jpg" data-alt="أريكة سديم البوكليه — الواجهة الأمامية" class="gallery-thumb rounded-md overflow-hidden border-2 border-light-primary bg-light-surface-container-low aspect-square transition-opacity duration-state-change">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB0hPCRISDnApRN_z-9MJqsx7l6prLGxBoWtzaGBG_CsNZWHirBTNGQ-b_pmw9_7us9U9mx-a7ccSr2M8v4gQ5YKHd5Ah_QE3YQm7xnv2Gna_01lKtYEmPJkn-IwMiIOed73XTUc6Kv1MvkbYa1PEKbqfu0gpFKdQTo9pBwyAjwtaeBenUf0t3lBXP3PypJfBP2VhXCjOZoE-ODtTA1usYR-5SQB2LDoO7F3vMdEf2-FGe01PAtHyzjFjgT" alt="زاوية أمامية" class="w-full h-full object-cover" data-stitch-original-src="a271714025f699cf===../../images/prod_sofa_boucle.jpg">
+              </button>
+              <button type="button" data-thumb="../../images/prod_sofa_side.jpg" data-alt="أريكة سديم البوكليه — الزاوية الجانبية" class="gallery-thumb rounded-md overflow-hidden border border-light-outline-variant bg-light-surface-container-low aspect-square opacity-75 hover:opacity-100 transition-opacity duration-state-change">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAvicQKpjyqLZD0F3iieydZGIi3jyOQ9oPopXq2ZFxz7NC5fbk2D22Bi779jPPFSDhTfxrmJDTtJLlegJxYnRI7W61jEMr9Mzbn1BoBXfKGZDDHul0bMVMAASOWam2Hv1NMr3hE4luvurv5Rj0dF_L7YrWphZH6Hj9Ezhj7SfMxTfX_gH-HRwi4esk6HJSHXXu9d_B9VzQ_1vEYav5cDT7JJhQ-Npw-AmZxbNcZ_bXj0VYzeWsIjhh4Pg" alt="زاوية جانبية" class="w-full h-full object-cover" data-stitch-original-src="e05b5d4340f62968===../../images/prod_sofa_side.jpg">
+              </button>
+              <button type="button" data-thumb="../../images/prod_sofa_detail_joinery.jpg" data-alt="تفاصيل نسيج البوكليه وخشب الجوز" class="gallery-thumb rounded-md overflow-hidden border border-light-outline-variant bg-light-surface-container-low aspect-square opacity-75 hover:opacity-100 transition-opacity duration-state-change">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAQZp5EUspFVAZmMWhsZa5006MoRwzJJ6AEDb0bNEkxHI8eXbMATqRuYjSJqIJwPmIZY7hygTI9vfX9wD2k5eFBYXAo63UYcAvtMHj4pZPtxI_zJ9iEPZoA8Crqc_GOuN86njppeR8lZW5ODhXItpvayO8Pt9mOEPeya23iLkEaglQlzQrdDXNfb3o31kys80GFOin7Zk_DB3PP5giev-N4egXYFBZ36L4dddGk6m_kl_3qOaTX9iSEjWz_t6OU0dZiWLc" alt="تفاصيل الخامة" class="w-full h-full object-cover" data-stitch-original-src="7372475927ec2bf2===../../images/prod_sofa_detail_joinery.jpg">
+              </button>
+              <button type="button" data-thumb="../../images/hero_living_room.jpg" data-alt="الأريكة داخل غرفة معيشة متكاملة" class="gallery-thumb rounded-md overflow-hidden border border-light-outline-variant bg-light-surface-container-low aspect-square opacity-75 hover:opacity-100 transition-opacity duration-state-change">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDUMGdTiPhL8ZslxS0nZvG3fFR6PxmrKZT50EY5Bi-mWuHcCqQbBOg8LQsma9wR1zl3wykH5hKXSeoG9IlyTCB-lSAWeQjJUXcklU0jShvP6jgQJiFg1NM_KPieUo2q6Uz3jbXEqralVzbk_MuRB-xuMOMs324va3WvFQjBugwCZTk04L3_ydaSuIXs7Rxn6UK35MsD2sMj5WsJcZe8_DqTCY2A0nzg5FenYTysIIEOF41aNUHTITy9NSBF" alt="في المساحة" class="w-full h-full object-cover" data-stitch-original-src="4f8b7ff9e4024a0f===../../images/hero_living_room.jpg">
+              </button>
+            </div>
+          </div>
+
+          <!-- Left 5 Columns (RTL): Product Configuration & Purchase -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg bg-light-surface-container-low border border-light-outline-variant rounded-lg p-gutter-xl">
+
+            <div class="flex flex-col gap-gutter-sm border-b border-light-outline-variant pb-gutter-lg">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">غرف المعيشة • مجموعة خريف 2026</span>
+                <div class="flex items-center gap-1">
+                  <span class="material-symbols-outlined text-[16px] text-light-secondary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">4.9 (38)</span>
+                </div>
+              </div>
+
+              <h1 class="font-display text-display-md-mobile lg:text-display-md text-light-on-surface" data-design-text-token="display-md">أريكة سديم البوكليه</h1>
+
+              <div class="flex items-baseline gap-gutter-md pt-1">
+                <span id="pd-price" class="font-headline text-headline-lg text-light-primary tabular-nums" data-design-text-token="headline-lg">8,900 ر.س</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">شامل الضريبة والتوصيل</span>
+              </div>
+
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty pt-1" data-design-text-token="body-md">
+                أريكة ثلاثية بخطوط معمارية منحنية، مكسوة بنسيج البوكليه البلجيكي الكثيف وتستند على أرجل منحوتة من خشب الجوز الأمريكي الصلب.
+              </p>
+            </div>
+
+            <!-- Configuration 1: Upholstery Swatch -->
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">لون القماش</span>
+                <span id="selected-fabric-name" class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">كريمي طبيعي</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm">
+                <button type="button" data-fabric="كريمي طبيعي" aria-label="كريمي طبيعي" class="fabric-swatch w-8 h-8 rounded-full bg-light-surface-container-highest ring-2 ring-light-primary ring-offset-2 border border-light-outline-variant transition-transform duration-state-change hover:scale-110"></button>
+                <button type="button" data-fabric="جوز داكن" aria-label="جوز داكن" class="fabric-swatch w-8 h-8 rounded-full bg-light-primary border border-light-outline-variant transition-transform duration-state-change hover:scale-110"></button>
+                <button type="button" data-fabric="طيني دافئ" aria-label="طيني دافئ" class="fabric-swatch w-8 h-8 rounded-full bg-light-secondary border border-light-outline-variant transition-transform duration-state-change hover:scale-110"></button>
+              </div>
+            </div>
+
+            <!-- Configuration 2: Size / Seating Capacity -->
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">المقاس والسعة</span>
+                <span id="selected-dims-label" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">235 × 98 × 76 CM</span>
+              </div>
+              <div class="grid grid-cols-2 gap-gutter-sm">
+                <button type="button" data-size-price="8900" data-size-dims="235 × 98 × 76 CM" data-size-label="ثلاثية (235 سم)" class="size-option py-2.5 px-gutter-md rounded border-2 border-light-primary bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">ثلاثية — 235 سم</span>
+                </button>
+                <button type="button" data-size-price="7200" data-size-dims="185 × 98 × 76 CM" data-size-label="ثنائية (185 سم)" class="size-option py-2.5 px-gutter-md rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant font-label text-label-lg hover:border-light-primary transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">ثنائية — 185 سم</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Quantity & Primary Action Row -->
+            <div class="flex items-center gap-gutter-sm pt-gutter-sm">
+              <div class="inline-flex items-center border border-light-outline-variant rounded bg-light-surface-container-lowest h-12">
+                <button id="pd-qty-dec" type="button" aria-label="إنقاص الكمية" class="w-10 h-full flex items-center justify-center hover:bg-light-surface-container text-light-on-surface">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">remove</span>
+                </button>
+                <span id="pd-qty-val" class="px-3 font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">1</span>
+                <button id="pd-qty-inc" type="button" aria-label="زيادة الكمية" class="w-10 h-full flex items-center justify-center hover:bg-light-surface-container text-light-on-surface">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+                </button>
+              </div>
+
+              <button id="pd-add-to-cart" type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="flex-1 h-12 inline-flex items-center justify-center gap-gutter-sm px-gutter-lg rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change active:scale-95">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">shopping_bag</span>
+                <span data-design-text-token="label-lg">أضف إلى السلة</span>
+              </button>
+
+              <button id="pd-wishlist-btn" type="button" aria-label="إضافة للمفضلة" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="w-12 h-12 shrink-0 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface flex items-center justify-center hover:border-light-secondary transition-colors duration-state-change">
+                <span id="pd-wishlist-icon" class="material-symbols-outlined text-[20px]" aria-hidden="true">favorite</span>
+              </button>
+            </div>
+
+            <!-- Trust & Delivery Signals -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm pt-gutter-md border-t border-light-outline-variant">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[18px] text-light-secondary" aria-hidden="true">local_shipping</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">توصيل وتركيب خلال 48 ساعة</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[18px] text-light-secondary" aria-hidden="true">verified</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">ضمان هيكلي لمدة 10 سنوات</span>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ARCHITECTURAL SPECS & DIMENSIONS TABS -->
+    <section class="py-section-sm lg:py-section-lg border-b border-light-outline-variant bg-light-surface-container-low">
+      <div class="max-w-[1440px] mx-auto px-5 lg:px-page-margin">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg" data-reveal>
+            <div class="flex flex-wrap gap-gutter-sm border-b border-light-outline-variant pb-gutter-md" role="tablist" aria-label="تفاصيل القطعة">
+              <button type="button" role="tab" aria-selected="true" data-spec-tab="dimensions" class="spec-tab px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">المواصفات والأبعاد</span>
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-spec-tab="materials" class="spec-tab px-gutter-md py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-lg transition-colors duration-state-change hover:border-light-primary">
+                <span data-design-text-token="label-lg">الخامات والحرفية</span>
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-spec-tab="care" class="spec-tab px-gutter-md py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-lg transition-colors duration-state-change hover:border-light-primary">
+                <span data-design-text-token="label-lg">العناية والضمان</span>
+              </button>
+            </div>
+
+            <div id="spec-panel-content" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl flex flex-col gap-gutter-md">
+              <h2 id="spec-title" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">الأبعاد المعمارية والهيكل</h2>
+              <p id="spec-body" class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                صُممت أريكة سديم بارتفاع مقعد مريح (42 سم) وعمق جلوس رحب يمنح دعماً مثالياً للظهر. الهيكل الداخلي مصنوع من خشب الزان المجفف بالفرن مع أشرطة مرنة عالية الكثافة.
+              </p>
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+                <div class="flex flex-col gap-1">
+                  <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">العرض الكلي</span>
+                  <span id="spec-w" class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">235 CM</span>
+                </div>
+                <div class="flex flex-col gap-1">
+                  <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">العمق</span>
+                  <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">98 CM</span>
+                </div>
+                <div class="flex flex-col gap-1">
+                  <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">الارتفاع</span>
+                  <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">76 CM</span>
+                </div>
+                <div class="flex flex-col gap-1">
+                  <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">ارتفاع المقعد</span>
+                  <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">42 CM</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Left 5 Cols: Craftsmanship Highlight Card -->
+          <div class="lg:col-span-5 bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden" data-reveal>
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAQZp5EUspFVAZmMWhsZa5006MoRwzJJ6AEDb0bNEkxHI8eXbMATqRuYjSJqIJwPmIZY7hygTI9vfX9wD2k5eFBYXAo63UYcAvtMHj4pZPtxI_zJ9iEPZoA8Crqc_GOuN86njppeR8lZW5ODhXItpvayO8Pt9mOEPeya23iLkEaglQlzQrdDXNfb3o31kys80GFOin7Zk_DB3PP5giev-N4egXYFBZ36L4dddGk6m_kl_3qOaTX9iSEjWz_t6OU0dZiWLc" alt="تفاصيل الحرفية والخشب" class="w-full aspect-[16/10] object-cover" data-stitch-original-src="7372475927ec2bf2===../../images/prod_sofa_detail_joinery.jpg">
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">JOINERY &amp; TEXTILE</span>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">تلاقي الجوز الصلب مع البوكليه</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                كل قاعدة خشبية تُصنفر وتُطلى يدوياً بثلاث طبقات من الزيت النباتي غير اللامع.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPLEMENTARY PIECES -->
+    <section class="py-section-sm lg:py-section-lg bg-light-surface">
+      <div class="max-w-[1440px] mx-auto px-5 lg:px-page-margin">
+        <div class="flex items-end justify-between gap-gutter-md mb-gutter-xl" data-reveal>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">تنسجم مع المساحة</span>
+            <h2 class="font-display text-display-md-mobile lg:text-display-md text-light-on-surface" data-design-text-token="display-md">قطع تكمل أناقة الغرفة</h2>
+          </div>
+          <a href="../home/Home.html#products" class="font-label text-label-lg text-light-primary hover:text-light-secondary transition-colors duration-state-change">عرض الكل</a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch" data-reveal>
+          <!-- Card 1 -->
+          <article class="bg-light-surface-container-low rounded-md border border-light-outline-variant overflow-hidden flex flex-col justify-between transition-colors duration-state-change hover:border-light-primary">
+            <div>
+              <div class="aspect-[4/3] bg-light-surface-container overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA4_yDIfAQ7XpCeGJodmc8mLB77jxqrgFEoL1I1_31Jm4sDr70nkhrY_0pdp4TnQ2LC74laBqN3GM1zCfqBmacSx7GDgtT_lwjB2jQ-bwTbqI51cQcV4VHrYaJq4LkcYSy28F819JS2pHYMHc-kqfK7j-Gxdm-Lix6n276suxre7y-E5ZLJogGjVpJolUZhs8_38XNJd1yakIsUVshCNZTwJw0KE6QANtSRJpbmoY5hU6uWw_vGlBv3HFXq5Cc03Q" alt="طاولة ترافرتين سُكون" class="w-full h-full object-cover" data-stitch-original-src="a36a3399f79d0b55===../../images/prod_table_travertine.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-1">
+                <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">غرف المعيشة</span>
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">طاولة ترافرتين سُكون</h3>
+              </div>
+            </div>
+            <div class="p-gutter-lg pt-0 flex items-center justify-between">
+              <span class="font-title text-title-md text-light-primary tabular-nums" data-design-text-token="title-md">4,800 ر.س</span>
+              <button type="button" data-quick-add="table-travertine" class="quick-add-rel px-3.5 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-sm hover:bg-light-primary-container transition-colors duration-state-change">أضف للسلة</button>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="bg-light-surface-container-low rounded-md border border-light-outline-variant overflow-hidden flex flex-col justify-between transition-colors duration-state-change hover:border-light-primary">
+            <div>
+              <div class="aspect-[4/3] bg-light-surface-container overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBeVLpzIN412zMd3LHRloSxQ6Aky1vXrJeOR5H5BALqudO0JIXl7LEU-LDH3LBtWHXmC4nAU2u4BV2An2k89acUPnmp-ecBKKizTIyos2ifnH5_LiK_qvg85OmB_JJ8jI0Gn4lW_dMPcW-Q2KgXiYohCaRVNebL1-mo3tfFerpTyQPDP91E-gEzci_mjAcIP2AP2jCnlH5FFnj0aOak4M3sklY9VyHe3C1BAkN2dlR98LcXXJTNQksK2S6s-g" alt="كرسي نجد من خشب الجوز" class="w-full h-full object-cover" data-stitch-original-src="ac6a959b060e6d9c===../../images/prod_chair_walnut.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-1">
+                <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">غرف الطعام</span>
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">كرسي نجد من خشب الجوز</h3>
+              </div>
+            </div>
+            <div class="p-gutter-lg pt-0 flex items-center justify-between">
+              <span class="font-title text-title-md text-light-primary tabular-nums" data-design-text-token="title-md">2,450 ر.س</span>
+              <button type="button" data-quick-add="chair-walnut" class="quick-add-rel px-3.5 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-sm hover:bg-light-primary-container transition-colors duration-state-change">أضف للسلة</button>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="bg-light-surface-container-low rounded-md border border-light-outline-variant overflow-hidden flex flex-col justify-between transition-colors duration-state-change hover:border-light-primary">
+            <div>
+              <div class="aspect-[4/3] bg-light-surface-container overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBPMTHfnYN-ZMlRANsR2L7YWIt9mhKwniobBjYcLDcLRCyt4P8MgkyJJWRnQCU8Y9b_iwW1Wk_Tq_y7SAT8sPncFt3NkskxzgV3G_2hP0_bfq6OnW8DPzVSwa6Aty78wkcNLC3br8O7AsgiP1lVxYdKSccAMqKEonp8SLuMThdkaO55U9QnSA0gUpkJeGPondOLIpkHRkm2uATSU1uqVfIx6T0KoMBKSoBa3fImCckgDLyOgy_n1mUTHVU1" alt="كونسول أوتاد البلوط" class="w-full h-full object-cover" data-stitch-original-src="8c4533197a19c6d0===../../images/prod_console_oak.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-1">
+                <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">التخزين والكونسول</span>
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">كونسول أوتاد البلوط</h3>
+              </div>
+            </div>
+            <div class="p-gutter-lg pt-0 flex items-center justify-between">
+              <span class="font-title text-title-md text-light-primary tabular-nums" data-design-text-token="title-md">6,200 ر.س</span>
+              <button type="button" data-quick-add="console-oak" class="quick-add-rel px-3.5 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-sm hover:bg-light-primary-container transition-colors duration-state-change">أضف للسلة</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ARCHITECTURAL FOOTER (Shell Parity with Home) -->
+  <footer class="bg-light-inverse-surface text-light-inverse-on-surface border-t border-light-outline-variant">
+    <div class="max-w-[1440px] mx-auto px-5 lg:px-page-margin py-section-sm">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-gutter-xl pb-gutter-xl border-b border-light-outline/30">
+        <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-8 h-8 rounded bg-light-inverse-primary text-light-primary flex items-center justify-center font-headline text-title-md">أ</span>
+            <span class="font-headline text-title-lg" data-design-text-token="title-lg">أركان — ARKAN</span>
+          </div>
+          <p class="font-body text-body-sm opacity-80 max-w-xs text-pretty" data-design-text-token="body-sm">
+            دار تصميم أثاث معماري تجمع بين الحرفية الخشبية الأصيلة والخطوط المعاصرة الهادئة.
+          </p>
+        </div>
+
+        <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md" data-design-text-token="title-md">الأقسام</h3>
+          <a href="../home/Home.html#collections" class="font-body text-body-sm opacity-80 hover:opacity-100">غرف المعيشة</a>
+          <a href="../home/Home.html#collections" class="font-body text-body-sm opacity-80 hover:opacity-100">غرف الطعام</a>
+          <a href="../home/Home.html#collections" class="font-body text-body-sm opacity-80 hover:opacity-100">غرف النوم</a>
+          <a href="../home/Home.html#collections" class="font-body text-body-sm opacity-80 hover:opacity-100">الإضاءة والتحف</a>
+        </div>
+
+        <div class="lg:col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md" data-design-text-token="title-md">خدمة العملاء</h3>
+          <a href="../home/Home.html#products" class="font-body text-body-sm opacity-80 hover:opacity-100">سياسة التوصيل والتركيب</a>
+          <a href="../home/Home.html#craftsmanship" class="font-body text-body-sm opacity-80 hover:opacity-100">ضمان العشر سنوات</a>
+          <a href="../home/Home.html#craftsmanship" class="font-body text-body-sm opacity-80 hover:opacity-100">العناية بالخشب والرخام</a>
+        </div>
+
+        <div class="lg:col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md" data-design-text-token="title-md">صالة العرض الرئيسية</h3>
+          <p class="font-body text-body-sm opacity-80" data-design-text-token="body-sm">حي العليا، طريق التحلية، الرياض</p>
+          <span class="font-mono text-mono-sm opacity-75" data-design-text-token="mono-sm">10:00 AM — 11:00 PM</span>
+        </div>
+      </div>
+
+      <div class="pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <span class="font-body text-body-sm opacity-70" data-design-text-token="body-sm">© 2026 أركان للأثاث المعماري. جميع الحقوق محفوظة.</span>
+        <span class="font-mono text-mono-sm opacity-70" data-design-text-token="mono-sm">12-COL ARCHITECTURAL GRID SYSTEM</span>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+<!-- SLIDE-OVER NAVIGATION DRAWER (MOBILE & TABLET) -->
+<div id="nav-backdrop" class="hidden fixed inset-0 z-50 bg-light-on-surface/40 transition-opacity duration-surface-enter"></div>
+<aside id="nav-drawer" aria-label="قائمة التنقل" class="fixed top-0 right-0 z-50 h-full w-full max-w-xs bg-light-surface border-l border-light-outline-variant flex flex-col justify-between transform translate-x-full transition-transform duration-surface-enter ease-surface-enter">
+  <div class="flex flex-col">
+    <div class="p-gutter-lg border-b border-light-outline-variant flex items-center justify-between">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="w-8 h-8 rounded bg-light-primary text-light-on-primary flex items-center justify-center font-headline text-title-md">أ</span>
+        <span class="font-headline text-title-lg text-light-on-surface">أركان</span>
+      </div>
+      <button id="btn-nav-close" type="button" aria-label="إغلاق القائمة" class="w-9 h-9 rounded-full flex items-center justify-center hover:bg-light-surface-container text-light-on-surface">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+      </button>
+    </div>
+    <nav aria-label="روابط التنقل السريع" class="p-gutter-lg flex flex-col gap-gutter-sm">
+      <a href="../home/Home.html#collections" class="nav-drawer-link flex items-center justify-between px-gutter-md py-3 rounded-md bg-light-surface-container-low hover:bg-light-surface-container text-light-on-surface font-title text-title-md">
+        <span>المجموعات</span>
+        <span class="material-symbols-outlined text-[18px] text-light-outline" aria-hidden="true">arrow_back</span>
+      </a>
+      <a href="../home/Home.html#products" class="nav-drawer-link flex items-center justify-between px-gutter-md py-3 rounded-md bg-light-surface-container-low hover:bg-light-surface-container text-light-on-surface font-title text-title-md">
+        <span>القطع المميزة</span>
+        <span class="material-symbols-outlined text-[18px] text-light-outline" aria-hidden="true">arrow_back</span>
+      </a>
+      <a href="../home/Home.html#craftsmanship" class="nav-drawer-link flex items-center justify-between px-gutter-md py-3 rounded-md bg-light-surface-container-low hover:bg-light-surface-container text-light-on-surface font-title text-title-md">
+        <span>الحرفية والخامات</span>
+        <span class="material-symbols-outlined text-[18px] text-light-outline" aria-hidden="true">arrow_back</span>
+      </a>
+    </nav>
+  </div>
+  <div class="p-gutter-lg border-t border-light-outline-variant bg-light-surface-container-low flex flex-col gap-gutter-xs">
+    <span class="font-label text-label-sm text-light-secondary">صالة العرض الرئيسية</span>
+    <p class="font-body text-body-sm text-light-on-surface-variant">حي العليا، طريق التحلية، الرياض</p>
+  </div>
+</aside>
+
+<!-- SLIDE-OVER SHOPPING CART DRAWER -->
+<div id="cart-backdrop" class="hidden fixed inset-0 z-50 bg-light-on-surface/40 transition-opacity duration-surface-enter"></div>
+<aside id="cart-drawer" aria-label="سلة التسوق" class="fixed top-0 left-0 z-50 h-full w-full max-w-md bg-light-surface border-r border-light-outline-variant flex flex-col transform -translate-x-full transition-transform duration-surface-enter ease-surface-enter">
+  <div class="p-gutter-lg border-b border-light-outline-variant flex items-center justify-between">
+    <div class="flex items-center gap-gutter-sm">
+      <span class="material-symbols-outlined text-light-primary" aria-hidden="true">shopping_bag</span>
+      <h2 class="font-headline text-headline-md text-light-on-surface">سلة التسوق</h2>
+    </div>
+    <button id="btn-cart-close" type="button" aria-label="إغلاق السلة" class="w-9 h-9 rounded-full flex items-center justify-center hover:bg-light-surface-container text-light-on-surface">
+      <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+    </button>
+  </div>
+  <div id="cart-items-list" class="flex-1 overflow-y-auto p-gutter-lg flex flex-col gap-gutter-md"></div>
+  <div class="p-gutter-lg border-t border-light-outline-variant bg-light-surface-container-low flex flex-col gap-gutter-md">
+    <div class="flex items-center justify-between">
+      <span class="font-title text-title-md text-light-on-surface">المجموع الفرعي</span>
+      <span id="cart-subtotal" class="font-headline text-headline-md text-light-primary tabular-nums">0 ر.س</span>
+    </div>
+    <button id="btn-checkout" type="button" class="w-full py-3.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">إتمام الطلب</button>
+  </div>
+</aside>
+
+<!-- TOAST NOTIFICATION -->
+<div id="toast" role="status" aria-live="polite" class="hidden fixed bottom-6 right-6 z-50 bg-light-inverse-surface text-light-inverse-on-surface px-gutter-lg py-3 rounded-md flex items-center gap-gutter-sm">
+  <span class="material-symbols-outlined text-[18px] text-light-secondary-container" aria-hidden="true">check_circle</span>
+  <span id="toast-msg" class="font-label text-label-lg"></span>
+</div>
+
+<script data-stitch-original-script="a36a3399f79d0b55===../../images/prod_table_travertine.jpg|||ac6a959b060e6d9c===../../images/prod_chair_walnut.jpg|||8c4533197a19c6d0===../../images/prod_console_oak.jpg|||ac6a959b060e6d9c===../../images/prod_chair_walnut.jpg|||a271714025f699cf===../../images/prod_sofa_boucle.jpg">
+(function () {
+  const RELATED = {
+    'table-travertine': { title: 'طاولة ترافرتين سُكون', price: 4800, image: 'https://lh3.googleusercontent.com/aida/ALJJyrA4_yDIfAQ7XpCeGJodmc8mLB77jxqrgFEoL1I1_31Jm4sDr70nkhrY_0pdp4TnQ2LC74laBqN3GM1zCfqBmacSx7GDgtT_lwjB2jQ-bwTbqI51cQcV4VHrYaJq4LkcYSy28F819JS2pHYMHc-kqfK7j-Gxdm-Lix6n276suxre7y-E5ZLJogGjVpJolUZhs8_38XNJd1yakIsUVshCNZTwJw0KE6QANtSRJpbmoY5hU6uWw_vGlBv3HFXq5Cc03Q', finish: 'ترافرتين رملي' },
+    'chair-walnut': { title: 'كرسي نجد من خشب الجوز', price: 2450, image: 'https://lh3.googleusercontent.com/aida/ALJJyrBeVLpzIN412zMd3LHRloSxQ6Aky1vXrJeOR5H5BALqudO0JIXl7LEU-LDH3LBtWHXmC4nAU2u4BV2An2k89acUPnmp-ecBKKizTIyos2ifnH5_LiK_qvg85OmB_JJ8jI0Gn4lW_dMPcW-Q2KgXiYohCaRVNebL1-mo3tfFerpTyQPDP91E-gEzci_mjAcIP2AP2jCnlH5FFnj0aOak4M3sklY9VyHe3C1BAkN2dlR98LcXXJTNQksK2S6s-g', finish: 'جوز أمريكي' },
+    'console-oak': { title: 'كونسول أوتاد البلوط', price: 6200, image: 'https://lh3.googleusercontent.com/aida/ALJJyrBPMTHfnYN-ZMlRANsR2L7YWIt9mhKwniobBjYcLDcLRCyt4P8MgkyJJWRnQCU8Y9b_iwW1Wk_Tq_y7SAT8sPncFt3NkskxzgV3G_2hP0_bfq6OnW8DPzVSwa6Aty78wkcNLC3br8O7AsgiP1lVxYdKSccAMqKEonp8SLuMThdkaO55U9QnSA0gUpkJeGPondOLIpkHRkm2uATSU1uqVfIx6T0KoMBKSoBa3fImCckgDLyOgy_n1mUTHVU1', finish: 'بلوط طبيعي' }
+  };
+
+  const SPECS = {
+    dimensions: {
+      title: 'الأبعاد المعمارية والهيكل',
+      body: 'صُممت أريكة سديم بارتفاع مقعد مريح (42 سم) وعمق جلوس رحب يمنح دعماً مثالياً للظهر. الهيكل الداخلي مصنوع من خشب الزان المجفف بالفرن مع أشرطة مرنة عالية الكثافة.'
+    },
+    materials: {
+      title: 'نسيج البوكليه البلجيكي والجوز الأمريكي',
+      body: 'تُكسى الأريكة بنسيج بوكليه معتمد وفق معيار OEKO-TEX 100 بملمس غني ومقاومة عالية للاحتكاك، مع أرجل منحوتة من خشب الجوز الأمريكي الصلب بتشطيب زيت نباتي غير لامع.'
+    },
+    care: {
+      title: 'العناية اليومية والضمان الشامل',
+      body: 'ننصح بتنظيف النسيج بفرشاة ناعمة أسبوعياً وتجنب المنظفات الكيميائية القوية. تشمل القطعة ضماناً هيكلياً لمدة 10 سنوات على الإطار الخشبي والوصلات.'
+    }
+  };
+
+  let currentPrice = 8900;
+  let currentFabric = 'كريمي طبيعي';
+  let currentSizeLabel = 'ثلاثية (235 سم)';
+  let qty = 1;
+  let isWishlisted = false;
+  let zoomed = false;
+  let cart = [{ id: 'chair-walnut', title: 'كرسي نجد من خشب الجوز', price: 2450, image: 'https://lh3.googleusercontent.com/aida/ALJJyrBeVLpzIN412zMd3LHRloSxQ6Aky1vXrJeOR5H5BALqudO0JIXl7LEU-LDH3LBtWHXmC4nAU2u4BV2An2k89acUPnmp-ecBKKizTIyos2ifnH5_LiK_qvg85OmB_JJ8jI0Gn4lW_dMPcW-Q2KgXiYohCaRVNebL1-mo3tfFerpTyQPDP91E-gEzci_mjAcIP2AP2jCnlH5FFnj0aOak4M3sklY9VyHe3C1BAkN2dlR98LcXXJTNQksK2S6s-g', finish: 'جوز أمريكي', qty: 1 }];
+
+  function formatPrice(v) {
+    return v.toLocaleString('en-US') + ' ر.س';
+  }
+
+  let toastTimer = null;
+  function showToast(msg) {
+    const t = document.getElementById('toast');
+    document.getElementById('toast-msg').textContent = msg;
+    t.classList.remove('hidden');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => t.classList.add('hidden'), 2600);
+  }
+
+  // Gallery Thumbnails
+  const mainImg = document.getElementById('main-gallery-img');
+  document.querySelectorAll('.gallery-thumb').forEach(btn => {
+    btn.addEventListener('click', () => {
+      mainImg.src = btn.dataset.thumb;
+      mainImg.alt = btn.dataset.alt;
+      document.querySelectorAll('.gallery-thumb').forEach(b => {
+        b.classList.remove('border-2', 'border-light-primary');
+        b.classList.add('border', 'border-light-outline-variant', 'opacity-75');
+      });
+      btn.classList.remove('border', 'border-light-outline-variant', 'opacity-75');
+      btn.classList.add('border-2', 'border-light-primary');
+    });
+  });
+
+  document.getElementById('btn-zoom-toggle').addEventListener('click', () => {
+    zoomed = !zoomed;
+    mainImg.classList.toggle('scale-125', zoomed);
+  });
+
+  // Fabric Swatches
+  document.querySelectorAll('.fabric-swatch').forEach(btn => {
+    btn.addEventListener('click', () => {
+      currentFabric = btn.dataset.fabric;
+      document.getElementById('selected-fabric-name').textContent = currentFabric;
+      document.querySelectorAll('.fabric-swatch').forEach(b => {
+        b.classList.remove('ring-2', 'ring-light-primary', 'ring-offset-2');
+      });
+      btn.classList.add('ring-2', 'ring-light-primary', 'ring-offset-2');
+    });
+  });
+
+  // Size Options
+  document.querySelectorAll('.size-option').forEach(btn => {
+    btn.addEventListener('click', () => {
+      currentPrice = Number(btn.dataset.sizePrice);
+      currentSizeLabel = btn.dataset.sizeLabel;
+      document.getElementById('pd-price').textContent = formatPrice(currentPrice);
+      document.getElementById('selected-dims-label').textContent = btn.dataset.sizeDims;
+      document.getElementById('spec-w').textContent = btn.dataset.sizeDims.split('×')[0].trim() + ' CM';
+      document.querySelectorAll('.size-option').forEach(b => {
+        b.className = b === btn
+          ? 'size-option py-2.5 px-gutter-md rounded border-2 border-light-primary bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg transition-colors duration-state-change'
+          : 'size-option py-2.5 px-gutter-md rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant font-label text-label-lg hover:border-light-primary transition-colors duration-state-change';
+      });
+    });
+  });
+
+  // Quantity Stepper
+  document.getElementById('pd-qty-inc').addEventListener('click', () => {
+    qty += 1;
+    document.getElementById('pd-qty-val').textContent = qty;
+  });
+  document.getElementById('pd-qty-dec').addEventListener('click', () => {
+    if (qty > 1) qty -= 1;
+    document.getElementById('pd-qty-val').textContent = qty;
+  });
+
+  // Wishlist Toggle
+  const wishBadge = document.getElementById('wishlist-count-badge');
+  const wishIcon = document.getElementById('pd-wishlist-icon');
+  document.getElementById('pd-wishlist-btn').addEventListener('click', () => {
+    isWishlisted = !isWishlisted;
+    wishIcon.style.fontVariationSettings = isWishlisted ? "'FILL' 1" : "'FILL' 0";
+    wishIcon.classList.toggle('text-light-secondary', isWishlisted);
+    wishBadge.textContent = isWishlisted ? '1' : '0';
+    wishBadge.classList.toggle('hidden', !isWishlisted);
+    showToast(isWishlisted ? 'تمت إضافة القطعة إلى المفضلة' : 'تمت إزالة القطعة من المفضلة');
+  });
+
+  // Spec Tabs
+  document.querySelectorAll('.spec-tab').forEach(tab => {
+    tab.addEventListener('click', () => {
+      const data = SPECS[tab.dataset.specTab];
+      if (!data) return;
+      document.getElementById('spec-title').textContent = data.title;
+      document.getElementById('spec-body').textContent = data.body;
+      document.querySelectorAll('.spec-tab').forEach(t => {
+        const active = t === tab;
+        t.setAttribute('aria-selected', active ? 'true' : 'false');
+        t.className = active
+          ? 'spec-tab px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change'
+          : 'spec-tab px-gutter-md py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-lg transition-colors duration-state-change hover:border-light-primary';
+      });
+    });
+  });
+
+  // Cart Rendering & Drawer
+  const cartDrawer = document.getElementById('cart-drawer');
+  const cartBackdrop = document.getElementById('cart-backdrop');
+  const cartList = document.getElementById('cart-items-list');
+
+  function renderCart() {
+    const totalQty = cart.reduce((s, i) => s + i.qty, 0);
+    document.getElementById('cart-count-badge').textContent = totalQty;
+    const subtotal = cart.reduce((s, i) => s + i.price * i.qty, 0);
+    document.getElementById('cart-subtotal').textContent = formatPrice(subtotal);
+
+    cartList.innerHTML = cart.map((item, idx) => `
+      <div class="flex gap-gutter-md p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant">
+        <img src="${item.image}" alt="${item.title}" class="w-20 h-20 rounded object-cover shrink-0 bg-light-surface-container" />
+        <div class="flex-1 flex flex-col justify-between min-w-0">
+          <div class="flex items-start justify-between gap-2">
+            <div class="min-w-0">
+              <h4 class="font-title text-title-md text-light-on-surface truncate">${item.title}</h4>
+              <span class="font-body text-body-sm text-light-on-surface-variant">${item.finish}</span>
+            </div>
+            <button type="button" data-rm="${idx}" class="text-light-outline hover:text-light-error">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">delete</span>
+            </button>
+          </div>
+          <div class="flex items-center justify-between pt-2">
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">الكمية: ${item.qty}</span>
+            <span class="font-title text-title-md text-light-primary tabular-nums">${formatPrice(item.price * item.qty)}</span>
+          </div>
+        </div>
+      </div>
+    `).join('');
+  }
+
+  function openCart() {
+    cartBackdrop.classList.remove('hidden');
+    cartDrawer.classList.remove('-translate-x-full');
+  }
+  function closeCart() {
+    cartBackdrop.classList.add('hidden');
+    cartDrawer.classList.add('-translate-x-full');
+  }
+
+  document.getElementById('btn-cart-open').addEventListener('click', openCart);
+  document.getElementById('btn-cart-close').addEventListener('click', closeCart);
+  cartBackdrop.addEventListener('click', closeCart);
+  cartList.addEventListener('click', (e) => {
+    const rm = e.target.closest('[data-rm]');
+    if (rm) {
+      cart.splice(Number(rm.dataset.rm), 1);
+      renderCart();
+    }
+  });
+
+  document.getElementById('pd-add-to-cart').addEventListener('click', () => {
+    cart.push({
+      id: 'sofa-boucle',
+      title: 'أريكة سديم البوكليه',
+      price: currentPrice,
+      image: 'https://lh3.googleusercontent.com/aida/ALJJyrB0hPCRISDnApRN_z-9MJqsx7l6prLGxBoWtzaGBG_CsNZWHirBTNGQ-b_pmw9_7us9U9mx-a7ccSr2M8v4gQ5YKHd5Ah_QE3YQm7xnv2Gna_01lKtYEmPJkn-IwMiIOed73XTUc6Kv1MvkbYa1PEKbqfu0gpFKdQTo9pBwyAjwtaeBenUf0t3lBXP3PypJfBP2VhXCjOZoE-ODtTA1usYR-5SQB2LDoO7F3vMdEf2-FGe01PAtHyzjFjgT',
+      finish: `${currentFabric} • ${currentSizeLabel}`,
+      qty
+    });
+    renderCart();
+    showToast('تمت إضافة «أريكة سديم البوكليه» إلى السلة');
+  });
+
+  document.querySelectorAll('.quick-add-rel').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const p = RELATED[btn.dataset.quickAdd];
+      if (!p) return;
+      cart.push({ id: btn.dataset.quickAdd, title: p.title, price: p.price, image: p.image, finish: p.finish, qty: 1 });
+      renderCart();
+      showToast(`تمت إضافة «${p.title}» إلى السلة`);
+    });
+  });
+
+  // Nav Drawer
+  const navDrawer = document.getElementById('nav-drawer');
+  const navBackdrop = document.getElementById('nav-backdrop');
+  const btnNavOpen = document.getElementById('btn-nav-open');
+  function openNav() {
+    navBackdrop.classList.remove('hidden');
+    navDrawer.classList.remove('translate-x-full');
+    if (btnNavOpen) btnNavOpen.setAttribute('aria-expanded', 'true');
+  }
+  function closeNav() {
+    navBackdrop.classList.add('hidden');
+    navDrawer.classList.add('translate-x-full');
+    if (btnNavOpen) btnNavOpen.setAttribute('aria-expanded', 'false');
+  }
+  if (btnNavOpen) btnNavOpen.addEventListener('click', openNav);
+  document.getElementById('btn-nav-close').addEventListener('click', closeNav);
+  navBackdrop.addEventListener('click', closeNav);
+
+  // Scroll Reveal
+  const revealEls = document.querySelectorAll('[data-reveal]');
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    revealEls.forEach(el => observer.observe(el));
+  } else {
+    revealEls.forEach(el => el.classList.add('is-visible'));
+  }
+
+  renderCart();
+})();
+</script>
+
+
+
+</body></html>

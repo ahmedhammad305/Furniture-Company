@@ -1,0 +1,609 @@
+<!DOCTYPE html><html lang="ar" dir="rtl" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>من نحن — أركان</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#432714',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#5C3D28',
+        'light-on-primary-container': '#D4A88D',
+        'light-secondary': '#994625',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE956D',
+        'light-on-secondary-container': '#762C0C',
+        'light-tertiary': '#0F3236',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#28494D',
+        'light-on-tertiary-container': '#95B7BC',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF9F4',
+        'light-on-background': '#1C1C19',
+        'light-surface': '#FCF9F4',
+        'light-surface-dim': '#DCDAD5',
+        'light-surface-bright': '#FCF9F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3EE',
+        'light-surface-container': '#F0EDE9',
+        'light-surface-container-high': '#EBE8E3',
+        'light-surface-container-highest': '#E5E2DD',
+        'light-on-surface': '#1C1C19',
+        'light-surface-variant': '#F1DFD6',
+        'light-on-surface-variant': '#50443E',
+        'light-outline': '#82746D',
+        'light-outline-variant': '#D4C3BA',
+        'light-inverse-surface': '#31302D',
+        'light-inverse-on-surface': '#F3F0EB',
+        'light-inverse-primary': '#EBBDA1',
+        'dark-primary': '#EBBDA1',
+        'dark-on-primary': '#462A16',
+        'dark-primary-container': '#5C3D28',
+        'dark-on-primary-container': '#D4A88D',
+        'dark-secondary': '#FFB59A',
+        'dark-on-secondary': '#5B1B00',
+        'dark-secondary-container': '#7A2F10',
+        'dark-on-secondary-container': '#FF9B76',
+        'dark-tertiary': '#AACDD1',
+        'dark-on-tertiary': '#123539',
+        'dark-tertiary-container': '#28494D',
+        'dark-on-tertiary-container': '#95B7BC',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131411',
+        'dark-on-background': '#E5E2DD',
+        'dark-surface': '#131411',
+        'dark-surface-dim': '#131411',
+        'dark-surface-bright': '#3A3936',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1C1C19',
+        'dark-surface-container': '#20201D',
+        'dark-surface-container-high': '#2A2A27',
+        'dark-surface-container-highest': '#353532',
+        'dark-on-surface': '#E5E2DD',
+        'dark-surface-variant': '#50443E',
+        'dark-on-surface-variant': '#D4C3BA',
+        'dark-outline': '#9C8E86',
+        'dark-outline-variant': '#50443E',
+        'dark-inverse-surface': '#E5E2DD',
+        'dark-inverse-on-surface': '#31302D',
+        'dark-inverse-primary': '#795740',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Cairo"', 'sans-serif'],
+        'headline': ['"Cairo"', 'sans-serif'],
+        'title': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'body': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'label': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '68px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '42px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '52px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '42px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '320ms',
+        'reveal-scroll': '500ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'reveal-scroll': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'reveal-scroll': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'surface-exit': 'cubic-bezier(0.4, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700&amp;family=IBM+Plex+Mono:wght@500&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+
+    [data-reveal] {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 500ms cubic-bezier(0.16, 1, 0.3, 1), transform 500ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    [data-reveal].is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @keyframes heroFadeUp {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .hero-stagger-1 { animation: heroFadeUp 500ms cubic-bezier(0.16, 1, 0.3, 1) 60ms both; }
+    .hero-stagger-2 { animation: heroFadeUp 500ms cubic-bezier(0.16, 1, 0.3, 1) 160ms both; }
+    .hero-stagger-3 { animation: heroFadeUp 500ms cubic-bezier(0.16, 1, 0.3, 1) 260ms both; }
+    .hero-stagger-4 { animation: heroFadeUp 650ms cubic-bezier(0.16, 1, 0.3, 1) 140ms both; }
+
+    @media (prefers-reduced-motion: reduce) {
+      [data-reveal], .hero-stagger-1, .hero-stagger-2, .hero-stagger-3, .hero-stagger-4 {
+        animation: none !important;
+        transition: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+
+<div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Top Announcement Strip -->
+  <div class="bg-light-primary text-light-on-primary border-b border-light-primary-container">
+    <div class="max-w-[1440px] mx-auto px-5 lg:px-page-margin py-2 flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-[16px]" aria-hidden="true">local_shipping</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">توصيل وتركيب مجاني للطلبات فوق 3,500 ر.س داخل المملكة</span>
+      </div>
+      <div class="hidden sm:flex items-center gap-gutter-lg">
+        <span class="font-mono text-mono-sm opacity-80" data-design-text-token="mono-sm">ARKAN ATELIER • 2026</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Architectural Header (Shell Parity) -->
+  <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-[1440px] mx-auto px-5 lg:px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+      <div class="flex items-center gap-gutter-sm">
+        <button id="btn-nav-open" type="button" aria-label="فتح قائمة التنقل" aria-controls="nav-drawer" aria-expanded="false" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface transition-colors duration-state-change hover:bg-light-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+        </button>
+
+        <a href="../home/Home.html" class="flex items-center gap-gutter-sm group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded">
+          <span class="w-9 h-9 rounded bg-light-primary text-light-on-primary flex items-center justify-center font-headline text-title-lg transition-transform duration-state-change group-hover:scale-105" data-design-text-token="title-lg">أ</span>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-light-on-surface leading-none" data-design-text-token="title-lg">أركان</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tracking-wider" data-design-text-token="mono-sm">ARKAN</span>
+          </div>
+        </a>
+      </div>
+
+      <nav aria-label="التنقل الرئيسي" class="hidden lg:flex items-center gap-gutter-xl">
+        <a href="../home/Home.html#collections" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors duration-state-change" data-design-text-token="label-lg">المجموعات</a>
+        <a href="../home/Home.html#products" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors duration-state-change" data-design-text-token="label-lg">القطع المميزة</a>
+        <a href="About.html" class="font-label text-label-lg text-light-secondary transition-colors duration-state-change" data-design-text-token="label-lg">من نحن</a>
+        <a href="../contact/Contact.html" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors duration-state-change" data-design-text-token="label-lg">تواصل معنا</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../home/Home.html#products" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary active:scale-95">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">shopping_bag</span>
+          <span class="hidden sm:inline" data-design-text-token="label-lg">تصفح المتجر</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+
+    <!-- EDITORIAL ABOUT HERO -->
+    <section class="py-section-sm lg:py-section-lg border-b border-light-outline-variant bg-light-surface">
+      <div class="max-w-[1440px] mx-auto px-5 lg:px-page-margin">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+            <div class="hero-stagger-1 inline-flex items-center gap-gutter-sm self-start px-3 py-1.5 rounded-full bg-light-surface-container border border-light-outline-variant">
+              <span class="material-symbols-outlined text-[16px] text-light-secondary" aria-hidden="true">architecture</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">قصتنا ورؤيتنا</span>
+            </div>
+
+            <h1 class="hero-stagger-2 font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">
+              نصنع أثاثاً يعيش مع العائلة لأجيال
+            </h1>
+
+            <p class="hero-stagger-3 font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+              بدأت «أركان» في الرياض عام 2018 كورشة نجارة معمارية صغيرة تؤمن بأن الأثاث ليس مجرد قطع استهلاكية، بل استثمار في سكون البيت وجودة تفاصيله اليومية.
+            </p>
+          </div>
+
+          <div class="lg:col-span-6 hero-stagger-4">
+            <div class="rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container group">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDwfQqs8wvQ9ZCdEVeylHqO8cgfcz3njIXABUqBsF4IRb8sVureGLYjc83QIMMRgCIThdRRiVHE89hKVO0i0uN70wTMjQhJUiDKYl6i8rvKz-owBkj4HRB1VPGSdPM9uS7OFc3Ms7fBsa4adsgEaB-wWZ1k5MhcNWsWeJT4QQ1bBx6eXPmzY3bTTIZZPLPPgsJeniwoPglW3NczFofmCgVdUdORct4igtw-3w8bTep0ezPg9CthKT3-" alt="استوديو أركان للأثاث المعماري" class="w-full aspect-[16/10] object-cover transition-transform duration-reveal-scroll ease-reveal-scroll group-hover:scale-105">
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 12-COL METRICS BAR -->
+    <section class="py-section-sm border-b border-light-outline-variant bg-light-surface-container-low">
+      <div class="max-w-[1440px] mx-auto px-5 lg:px-page-margin">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-gutter-lg" data-reveal>
+          <div class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-1 transition-transform duration-surface-enter ease-surface-enter hover:-translate-y-1 hover:border-light-primary">
+            <span class="countup font-display text-display-md-mobile lg:text-display-md text-light-primary tabular-nums" data-target="2018" data-prefix data-suffix data-design-text-token="display-md">2018</span>
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">عام التأسيس</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">انطلاقة الورشة في الرياض</span>
+          </div>
+          <div class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-1 transition-transform duration-surface-enter ease-surface-enter hover:-translate-y-1 hover:border-light-primary">
+            <span class="countup font-display text-display-md-mobile lg:text-display-md text-light-primary tabular-nums" data-target="4200" data-prefix="+" data-suffix data-design-text-token="display-md">+4,200</span>
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">مساحة مفروشة</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">منازل ومشاريع معمارية</span>
+          </div>
+          <div class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-1 transition-transform duration-surface-enter ease-surface-enter hover:-translate-y-1 hover:border-light-primary">
+            <span class="countup font-display text-display-md-mobile lg:text-display-md text-light-primary tabular-nums" data-target="100" data-prefix data-suffix="%" data-design-text-token="display-md">100%</span>
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">أخشاب معتمدة</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">مصادر مستدامة بشهادة FSC</span>
+          </div>
+          <div class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-1 transition-transform duration-surface-enter ease-surface-enter hover:-translate-y-1 hover:border-light-primary">
+            <span class="countup font-display text-display-md-mobile lg:text-display-md text-light-primary tabular-nums" data-target="10" data-prefix data-suffix data-design-text-token="display-md">10</span>
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">سنوات ضمان</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">ضمان هيكلي شامل للقطع</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE TIMELINE & PHILOSOPHY -->
+    <section class="py-section-sm lg:py-section-lg border-b border-light-outline-variant bg-light-surface">
+      <div class="max-w-[1440px] mx-auto px-5 lg:px-page-margin">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+          <div class="lg:col-span-5" data-reveal>
+            <div class="rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container group">
+              <img id="tl-img" src="https://lh3.googleusercontent.com/aida/ALJJyrBbGXtYO7_MlHJufNeIRlSNVHqp1KnNnsm1GuobEAdpCP3cYZsBM4CTE-oADysQNlNKZ7_DqDnariPxgysztdG40xd_Du56y9XD2Jch7YH-8ZDBBaGuamAHUhHwFjRhFT3ZmlvGyDtpyA3Aa4L_9Kd4jCfSwRD6MFJVZEWr5tVPFUes7Xaw3afnfFd-f5ysLM_FCE1Y8RW1O4UT3fJ9ltpJZxmR5j2GkaHI487r4etVGf7MzwZQdWchJQ" alt="الحرفية اليدوية في ورشة أركان" class="w-full aspect-[4/3] object-cover transition-all duration-surface-enter ease-surface-enter group-hover:scale-105">
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg" data-reveal>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">مسيرة أركان</span>
+              <h2 class="font-display text-display-md-mobile lg:text-display-md text-light-on-surface" data-design-text-token="display-md">من ورشة متخصصة إلى دار تصميم</h2>
+            </div>
+
+            <!-- Interactive Year Selector + Animated Progress Bar -->
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex flex-wrap gap-gutter-sm" role="tablist" aria-label="محطات زمنية">
+                <button type="button" role="tab" aria-selected="true" data-year="2018" class="timeline-btn px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-mono text-mono-sm transition-colors duration-state-change">2018</button>
+                <button type="button" role="tab" aria-selected="false" data-year="2021" class="timeline-btn px-gutter-md py-2 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-mono text-mono-sm hover:border-light-primary transition-colors duration-state-change">2021</button>
+                <button type="button" role="tab" aria-selected="false" data-year="2024" class="timeline-btn px-gutter-md py-2 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-mono text-mono-sm hover:border-light-primary transition-colors duration-state-change">2024</button>
+                <button type="button" role="tab" aria-selected="false" data-year="2026" class="timeline-btn px-gutter-md py-2 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-mono text-mono-sm hover:border-light-primary transition-colors duration-state-change">2026</button>
+              </div>
+              <div class="w-full h-1.5 rounded-full bg-light-surface-container-highest overflow-hidden">
+                <div id="tl-progress" class="h-full bg-light-secondary transition-all duration-surface-enter ease-surface-enter" style="width: 25%"></div>
+              </div>
+            </div>
+
+            <div id="tl-card" class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-xl flex flex-col gap-gutter-sm transition-opacity duration-state-change">
+              <h3 id="tl-title" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">تأسيس الورشة الأولى في الرياض</h3>
+              <p id="tl-desc" class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                انطلقنا بثلاثة حرفيين ومصمم معماري واحد لتنفيذ طاولات الطعام من خشب الجوز الصلب حسب الطلب، مع التركيز على التعشيق الخشبي الخالي من المسامير الظاهرة.
+              </p>
+            </div>
+
+            <div class="flex flex-wrap gap-gutter-md pt-gutter-xs">
+              <a href="../contact/Contact.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change active:scale-95">
+                <span data-design-text-token="label-lg">احجز زيارة لصالة العرض</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-PILLAR VALUES (INTERACTIVE EXPANDABLE CARDS) -->
+    <section class="py-section-sm lg:py-section-lg bg-light-surface-container-low">
+      <div class="max-w-[1440px] mx-auto px-5 lg:px-page-margin">
+        <div class="mb-gutter-xl" data-reveal>
+          <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">مبادئ التصميم</span>
+          <h2 class="font-display text-display-md-mobile lg:text-display-md text-light-on-surface mt-1" data-design-text-token="display-md">ما يميز كل قطعة من أركان</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch" data-reveal>
+          <button type="button" class="pillar-card text-right bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl flex flex-col justify-between gap-gutter-md transition-all duration-surface-enter ease-surface-enter hover:-translate-y-1 hover:border-light-primary">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span class="material-symbols-outlined text-[28px] text-light-secondary" aria-hidden="true">forest</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">01</span>
+              </div>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">خشب طبيعي مستدام</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">نختار ألواح الجوز والبلوط من غابات تلتزم بإعادة التشجير، ونحتفظ بعروق الخشب الطبيعية دون طلاء صناعي ثقيل.</p>
+            </div>
+            <div class="pillar-detail hidden pt-gutter-sm border-t border-light-outline-variant font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">
+              معيار التجفيف: رطوبة 8% داخل أفران مخصصة لمنع التمدد والانكماش.
+            </div>
+          </button>
+
+          <button type="button" class="pillar-card text-right bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl flex flex-col justify-between gap-gutter-md transition-all duration-surface-enter ease-surface-enter hover:-translate-y-1 hover:border-light-primary">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span class="material-symbols-outlined text-[28px] text-light-secondary" aria-hidden="true">handyman</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">02</span>
+              </div>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">تعشيق يدوي متقن</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">كل وصلة تخضع لاختبار الثبات والانسيابية لتتحمل الاستخدام اليومي لسنوات طويلة دون ارتخاء.</p>
+            </div>
+            <div class="pillar-detail hidden pt-gutter-sm border-t border-light-outline-variant font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">
+              تقنية النقر واللسان (Mortise &amp; Tenon) مع تشطيب زيت نباتي يدوي.
+            </div>
+          </button>
+
+          <button type="button" class="pillar-card text-right bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl flex flex-col justify-between gap-gutter-md transition-all duration-surface-enter ease-surface-enter hover:-translate-y-1 hover:border-light-primary">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span class="material-symbols-outlined text-[28px] text-light-secondary" aria-hidden="true">straighten</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">03</span>
+              </div>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">تفصيل حسب المساحة</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">نعدل المقاسات والارتفاعات ونوع القماش لتتوافق القطعة بدقة مع مخطط غرفتك وإضاءتها.</p>
+            </div>
+            <div class="pillar-detail hidden pt-gutter-sm border-t border-light-outline-variant font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">
+              معاينة هندسية ثلاثية الأبعاد قبل بدء التصنيع في الورشة.
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ARCHITECTURAL FOOTER (Shell Parity) -->
+  <footer class="bg-light-inverse-surface text-light-inverse-on-surface border-t border-light-outline-variant">
+    <div class="max-w-[1440px] mx-auto px-5 lg:px-page-margin py-section-sm">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-gutter-xl pb-gutter-xl border-b border-light-outline/30">
+        <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-8 h-8 rounded bg-light-inverse-primary text-light-primary flex items-center justify-center font-headline text-title-md">أ</span>
+            <span class="font-headline text-title-lg" data-design-text-token="title-lg">أركان — ARKAN</span>
+          </div>
+          <p class="font-body text-body-sm opacity-80 max-w-xs text-pretty" data-design-text-token="body-sm">
+            دار تصميم أثاث معماري تجمع بين الحرفية الخشبية الأصيلة والخطوط المعاصرة الهادئة.
+          </p>
+        </div>
+
+        <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md" data-design-text-token="title-md">الأقسام</h3>
+          <a href="../home/Home.html#collections" class="font-body text-body-sm opacity-80 hover:opacity-100">غرف المعيشة</a>
+          <a href="../home/Home.html#collections" class="font-body text-body-sm opacity-80 hover:opacity-100">غرف الطعام</a>
+          <a href="../home/Home.html#collections" class="font-body text-body-sm opacity-80 hover:opacity-100">غرف النوم</a>
+          <a href="../home/Home.html#collections" class="font-body text-body-sm opacity-80 hover:opacity-100">الإضاءة والتحف</a>
+        </div>
+
+        <div class="lg:col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md" data-design-text-token="title-md">عن أركان</h3>
+          <a href="About.html" class="font-body text-body-sm opacity-80 hover:opacity-100">من نحن</a>
+          <a href="../contact/Contact.html" class="font-body text-body-sm opacity-80 hover:opacity-100">تواصل معنا</a>
+          <a href="../home/Home.html#craftsmanship" class="font-body text-body-sm opacity-80 hover:opacity-100">ضمان العشر سنوات</a>
+        </div>
+
+        <div class="lg:col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md" data-design-text-token="title-md">صالة العرض الرئيسية</h3>
+          <p class="font-body text-body-sm opacity-80" data-design-text-token="body-sm">حي العليا، طريق التحلية، الرياض</p>
+          <span class="font-mono text-mono-sm opacity-75" data-design-text-token="mono-sm">10:00 AM — 11:00 PM</span>
+        </div>
+      </div>
+
+      <div class="pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <span class="font-body text-body-sm opacity-70" data-design-text-token="body-sm">© 2026 أركان للأثاث المعماري. جميع الحقوق محفوظة.</span>
+        <span class="font-mono text-mono-sm opacity-70" data-design-text-token="mono-sm">12-COL ARCHITECTURAL GRID SYSTEM</span>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+<!-- SLIDE-OVER NAVIGATION DRAWER (MOBILE & TABLET) -->
+<div id="nav-backdrop" class="hidden fixed inset-0 z-50 bg-light-on-surface/40 transition-opacity duration-surface-enter"></div>
+<aside id="nav-drawer" aria-label="قائمة التنقل" class="fixed top-0 right-0 z-50 h-full w-full max-w-xs bg-light-surface border-l border-light-outline-variant flex flex-col justify-between transform translate-x-full transition-transform duration-surface-enter ease-surface-enter">
+  <div class="flex flex-col">
+    <div class="p-gutter-lg border-b border-light-outline-variant flex items-center justify-between">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="w-8 h-8 rounded bg-light-primary text-light-on-primary flex items-center justify-center font-headline text-title-md">أ</span>
+        <span class="font-headline text-title-lg text-light-on-surface">أركان</span>
+      </div>
+      <button id="btn-nav-close" type="button" aria-label="إغلاق القائمة" class="w-9 h-9 rounded-full flex items-center justify-center hover:bg-light-surface-container text-light-on-surface">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+      </button>
+    </div>
+    <nav aria-label="روابط التنقل السريع" class="p-gutter-lg flex flex-col gap-gutter-sm">
+      <a href="../home/Home.html" class="nav-drawer-link flex items-center justify-between px-gutter-md py-3 rounded-md bg-light-surface-container-low hover:bg-light-surface-container text-light-on-surface font-title text-title-md">
+        <span>الرئيسية</span>
+        <span class="material-symbols-outlined text-[18px] text-light-outline" aria-hidden="true">arrow_back</span>
+      </a>
+      <a href="About.html" class="nav-drawer-link flex items-center justify-between px-gutter-md py-3 rounded-md bg-light-surface-container text-light-primary font-title text-title-md">
+        <span>من نحن</span>
+        <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">arrow_back</span>
+      </a>
+      <a href="../contact/Contact.html" class="nav-drawer-link flex items-center justify-between px-gutter-md py-3 rounded-md bg-light-surface-container-low hover:bg-light-surface-container text-light-on-surface font-title text-title-md">
+        <span>تواصل معنا</span>
+        <span class="material-symbols-outlined text-[18px] text-light-outline" aria-hidden="true">arrow_back</span>
+      </a>
+    </nav>
+  </div>
+  <div class="p-gutter-lg border-t border-light-outline-variant bg-light-surface-container-low flex flex-col gap-gutter-xs">
+    <span class="font-label text-label-sm text-light-secondary">صالة العرض الرئيسية</span>
+    <p class="font-body text-body-sm text-light-on-surface-variant">حي العليا، طريق التحلية، الرياض</p>
+  </div>
+</aside>
+
+<script data-stitch-original-script="3f78f7f60b25d9da===../../images/craft_workshop.jpg|||5bf5c10a8341f728===../../images/showroom_interior.jpg|||393d80a7d8c15b21===../../images/prod_table_travertine.jpg|||39518e05ba738463===../../images/atelier_story.jpg">
+(function () {
+  const TIMELINE = {
+    '2018': {
+      title: 'تأسيس الورشة الأولى في الرياض',
+      desc: 'انطلقنا بثلاثة حرفيين ومصمم معماري واحد لتنفيذ طاولات الطعام من خشب الجوز الصلب حسب الطلب، مع التركيز على التعشيق الخشبي الخالي من المسامير الظاهرة.',
+      progress: '25%',
+      image: 'https://lh3.googleusercontent.com/aida/ALJJyrBbGXtYO7_MlHJufNeIRlSNVHqp1KnNnsm1GuobEAdpCP3cYZsBM4CTE-oADysQNlNKZ7_DqDnariPxgysztdG40xd_Du56y9XD2Jch7YH-8ZDBBaGuamAHUhHwFjRhFT3ZmlvGyDtpyA3Aa4L_9Kd4jCfSwRD6MFJVZEWr5tVPFUes7Xaw3afnfFd-f5ysLM_FCE1Y8RW1O4UT3fJ9ltpJZxmR5j2GkaHI487r4etVGf7MzwZQdWchJQ'
+    },
+    '2021': {
+      title: 'افتتاح صالة العرض الرئيسية في العليا',
+      desc: 'انتقلنا إلى مساحة عرض معمارية متكاملة في الرياض تتيح للعملاء معاينة الأخشاب والأقمشة تحت إضاءة طبيعية قبل الطلب.',
+      progress: '50%',
+      image: 'https://lh3.googleusercontent.com/aida/ALJJyrDuznfQejV_0vpuOFoypUcUipsqVlxkOOwteMW-Lu7hYWP9Qt8RrumgYS-xEIem0VqOH5uWoOBnTyPeaPsf0LuA_WzG1WFxaP6sk3sfLc2wBB9hXuOJHFE--20SoSNc-qzcdd20ja1AbhZWbU8LNVEcijwybKDHPFpqmJsIaAsl9RXlvMsCbSgk3BRn1jR4YmjL_s10MwlyO2W_m03rsggWuF6-O_pyZFOOFiN9bjfVw6_lNzv2D30KQz6OXw'
+    },
+    '2024': {
+      title: 'إطلاق خط الرخام والحجر الطبيعي',
+      desc: 'أضفنا حجر الترافرتين الإيطالي والرخام المصقول إلى مجموعتنا لتكوين توازن دافئ بين الخشب الصلب والحجر.',
+      progress: '75%',
+      image: 'https://lh3.googleusercontent.com/aida/ALJJyrD1P_uzDDyZchQiJM0GI2t0jqIBkfAkL9GW6YfXAVVZHrlTSCSSr2wwge6lOQNLShvz0Kqbu469BJudNFXKph2Ua8BE1vVJ_0kOCBLhGN1rFIT7kwz93_pcy-GeYC11cq6xpojoBDOnaftoWn4S4Dws4rqnLpSo6B3d4JCi3BcQdNnIXm_xxfRtfMVC1UtlS2rgNSFrtQnPwFdSP8jwWtQzsWPTaV-ODRO862kMuaoPgfrXW06yRSqj6fE2ITN1qQ'
+    },
+    '2026': {
+      title: 'استوديو أركان للتصميم المخصص',
+      desc: 'أصبحنا نخدم أكثر من 4,200 منزل ومشروع سكني عبر خدمة التفصيل المعماري والتوصيل السريع خلال 48 ساعة.',
+      progress: '100%',
+      image: 'https://lh3.googleusercontent.com/aida/ALJJyrDwfQqs8wvQ9ZCdEVeylHqO8cgfcz3njIXABUqBsF4IRb8sVureGLYjc83QIMMRgCIThdRRiVHE89hKVO0i0uN70wTMjQhJUiDKYl6i8rvKz-owBkj4HRB1VPGSdPM9uS7OFc3Ms7fBsa4adsgEaB-wWZ1k5MhcNWsWeJT4QQ1bBx6eXPmzY3bTTIZZPLPPgsJeniwoPglW3NczFofmCgVdUdORct4igtw-3w8bTep0ezPg9CthKT3-'
+    }
+  };
+
+  const tlCard = document.getElementById('tl-card');
+  const tlImg = document.getElementById('tl-img');
+  const tlProgress = document.getElementById('tl-progress');
+
+  document.querySelectorAll('.timeline-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const data = TIMELINE[btn.dataset.year];
+      if (!data) return;
+      tlCard.classList.add('opacity-0');
+      setTimeout(() => {
+        document.getElementById('tl-title').textContent = data.title;
+        document.getElementById('tl-desc').textContent = data.desc;
+        tlImg.src = data.image;
+        tlProgress.style.width = data.progress;
+        tlCard.classList.remove('opacity-0');
+      }, 150);
+
+      document.querySelectorAll('.timeline-btn').forEach(b => {
+        const active = b === btn;
+        b.setAttribute('aria-selected', active ? 'true' : 'false');
+        b.className = active
+          ? 'timeline-btn px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-mono text-mono-sm transition-colors duration-state-change'
+          : 'timeline-btn px-gutter-md py-2 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-mono text-mono-sm hover:border-light-primary transition-colors duration-state-change';
+      });
+    });
+  });
+
+  // Interactive Pillar Cards
+  document.querySelectorAll('.pillar-card').forEach(card => {
+    card.addEventListener('click', () => {
+      const detail = card.querySelector('.pillar-detail');
+      if (detail) {
+        const isHidden = detail.classList.contains('hidden');
+        detail.classList.toggle('hidden', !isHidden);
+        card.classList.toggle('border-light-primary', isHidden);
+      }
+    });
+  });
+
+  // Count-up Metrics
+  function animateCount(el) {
+    const target = Number(el.dataset.target);
+    const prefix = el.dataset.prefix || '';
+    const suffix = el.dataset.suffix || '';
+    const duration = 900;
+    const start = performance.now();
+    function tick(now) {
+      const p = Math.min(1, (now - start) / duration);
+      const eased = 1 - Math.pow(1 - p, 3);
+      const val = Math.round(target * eased);
+      el.textContent = prefix + (target >= 1000 && target !== 2018 ? val.toLocaleString('en-US') : val) + suffix;
+      if (p < 1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  }
+
+  // Nav Drawer
+  const navDrawer = document.getElementById('nav-drawer');
+  const navBackdrop = document.getElementById('nav-backdrop');
+  const btnNavOpen = document.getElementById('btn-nav-open');
+  function openNav() {
+    navBackdrop.classList.remove('hidden');
+    navDrawer.classList.remove('translate-x-full');
+    if (btnNavOpen) btnNavOpen.setAttribute('aria-expanded', 'true');
+  }
+  function closeNav() {
+    navBackdrop.classList.add('hidden');
+    navDrawer.classList.add('translate-x-full');
+    if (btnNavOpen) btnNavOpen.setAttribute('aria-expanded', 'false');
+  }
+  if (btnNavOpen) btnNavOpen.addEventListener('click', openNav);
+  document.getElementById('btn-nav-close').addEventListener('click', closeNav);
+  navBackdrop.addEventListener('click', closeNav);
+
+  // Scroll Reveal & Count-up Observer
+  const revealEls = document.querySelectorAll('[data-reveal]');
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          entry.target.querySelectorAll('.countup').forEach(el => animateCount(el));
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    revealEls.forEach(el => observer.observe(el));
+  } else {
+    revealEls.forEach(el => el.classList.add('is-visible'));
+  }
+})();
+</script>
+
+
+
+</body></html>

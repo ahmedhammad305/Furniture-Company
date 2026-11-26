@@ -1,0 +1,511 @@
+<!DOCTYPE html><html lang="ar" dir="rtl" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>إتمام الطلب — أركان</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#432714',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#5C3D28',
+        'light-on-primary-container': '#D4A88D',
+        'light-secondary': '#994625',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE956D',
+        'light-on-secondary-container': '#762C0C',
+        'light-tertiary': '#0F3236',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#28494D',
+        'light-on-tertiary-container': '#95B7BC',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF9F4',
+        'light-on-background': '#1C1C19',
+        'light-surface': '#FCF9F4',
+        'light-surface-dim': '#DCDAD5',
+        'light-surface-bright': '#FCF9F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3EE',
+        'light-surface-container': '#F0EDE9',
+        'light-surface-container-high': '#EBE8E3',
+        'light-surface-container-highest': '#E5E2DD',
+        'light-on-surface': '#1C1C19',
+        'light-surface-variant': '#F1DFD6',
+        'light-on-surface-variant': '#50443E',
+        'light-outline': '#82746D',
+        'light-outline-variant': '#D4C3BA',
+        'light-inverse-surface': '#31302D',
+        'light-inverse-on-surface': '#F3F0EB',
+        'light-inverse-primary': '#EBBDA1',
+        'dark-primary': '#EBBDA1',
+        'dark-on-primary': '#462A16',
+        'dark-primary-container': '#5C3D28',
+        'dark-on-primary-container': '#D4A88D',
+        'dark-secondary': '#FFB59A',
+        'dark-on-secondary': '#5B1B00',
+        'dark-secondary-container': '#7A2F10',
+        'dark-on-secondary-container': '#FF9B76',
+        'dark-tertiary': '#AACDD1',
+        'dark-on-tertiary': '#123539',
+        'dark-tertiary-container': '#28494D',
+        'dark-on-tertiary-container': '#95B7BC',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131411',
+        'dark-on-background': '#E5E2DD',
+        'dark-surface': '#131411',
+        'dark-surface-dim': '#131411',
+        'dark-surface-bright': '#3A3936',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1C1C19',
+        'dark-surface-container': '#20201D',
+        'dark-surface-container-high': '#2A2A27',
+        'dark-surface-container-highest': '#353532',
+        'dark-on-surface': '#E5E2DD',
+        'dark-surface-variant': '#50443E',
+        'dark-on-surface-variant': '#D4C3BA',
+        'dark-outline': '#9C8E86',
+        'dark-outline-variant': '#50443E',
+        'dark-inverse-surface': '#E5E2DD',
+        'dark-inverse-on-surface': '#31302D',
+        'dark-inverse-primary': '#795740',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Cairo"', 'sans-serif'],
+        'headline': ['"Cairo"', 'sans-serif'],
+        'title': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'body': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'label': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '68px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '42px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '52px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '42px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '320ms',
+        'reveal-scroll': '500ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'reveal-scroll': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'reveal-scroll': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'surface-exit': 'cubic-bezier(0.4, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700&amp;family=IBM+Plex+Mono:wght@500&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .checkout-enter { animation: fadeUp 450ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .checkout-enter { animation: none !important; opacity: 1 !important; transform: none !important; }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+
+<div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Focused Task-Flow Header -->
+  <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-[1440px] mx-auto px-5 lg:px-page-margin h-20 flex items-center justify-between gap-gutter-md">
+      <a href="../home/Home.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+        <span data-design-text-token="label-lg">العودة للمتجر</span>
+      </a>
+
+      <a href="../home/Home.html" class="flex items-center gap-gutter-sm">
+        <span class="w-9 h-9 rounded bg-light-primary text-light-on-primary flex items-center justify-center font-headline text-title-lg" data-design-text-token="title-lg">أ</span>
+        <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">أركان</span>
+      </a>
+
+      <div class="hidden sm:flex items-center gap-gutter-xs text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-[18px] text-light-secondary" aria-hidden="true">lock</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">دفع آمن ومشفر</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 py-section-sm lg:py-12">
+    <div class="max-w-[1440px] mx-auto px-5 lg:px-page-margin">
+
+      <!-- Checkout Steps Indicator -->
+      <div class="mb-gutter-xl flex flex-wrap items-center justify-between gap-gutter-md pb-gutter-lg border-b border-light-outline-variant">
+        <div class="flex flex-col gap-1">
+          <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">CHECKOUT • ARKAN</span>
+          <h1 class="font-display text-display-md-mobile lg:text-display-md text-light-on-surface" data-design-text-token="display-md">إتمام الطلب</h1>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm sm:gap-gutter-md">
+          <div class="flex items-center gap-1.5">
+            <span class="w-6 h-6 rounded-full bg-light-primary text-light-on-primary font-mono text-mono-sm flex items-center justify-center">1</span>
+            <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">التوصيل</span>
+          </div>
+          <span class="w-6 h-px bg-light-outline-variant"></span>
+          <div class="flex items-center gap-1.5">
+            <span id="step-2-badge" class="w-6 h-6 rounded-full bg-light-primary text-light-on-primary font-mono text-mono-sm flex items-center justify-center">2</span>
+            <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">الدفع</span>
+          </div>
+          <span class="w-6 h-px bg-light-outline-variant"></span>
+          <div class="flex items-center gap-1.5">
+            <span id="step-3-badge" class="w-6 h-6 rounded-full bg-light-surface-container-highest text-light-on-surface-variant font-mono text-mono-sm flex items-center justify-center">3</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">التأكيد</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 12-COLUMN CHECKOUT GRID -->
+      <div id="checkout-grid" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start checkout-enter">
+
+        <!-- Right 7 Columns (RTL): Shipping, Delivery Slot & Payment -->
+        <form id="checkout-form" class="lg:col-span-7 flex flex-col gap-gutter-xl">
+
+          <!-- Block 1: Recipient & Address -->
+          <section class="bg-light-surface-container-low border border-light-outline-variant rounded-lg p-gutter-xl flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">1. عنوان التوصيل والتركيب</h2>
+              <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">توصيل مجاني</span>
+            </div>
+
+            <!-- Interactive Address Type Chips -->
+            <div class="flex flex-wrap gap-gutter-sm" role="group" aria-label="نوع العقار">
+              <button type="button" aria-pressed="true" class="addr-chip px-gutter-md py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors duration-state-change">منزل / شقة</button>
+              <button type="button" aria-pressed="false" class="addr-chip px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-sm hover:border-light-primary transition-colors duration-state-change">فيلا</button>
+              <button type="button" aria-pressed="false" class="addr-chip px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-sm hover:border-light-primary transition-colors duration-state-change">مكتب / شركة</button>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">الاسم الكامل</span>
+                <input id="co-name" type="text" required value="فيصل العتيبي" class="rounded bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-3 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+              </label>
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">رقم الجوال</span>
+                <input id="co-phone" type="tel" required value="0554829104" class="rounded bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-3 font-mono text-mono-sm text-light-on-surface focus:border-light-primary focus:ring-0">
+              </label>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">المدينة</span>
+                <select id="co-city" class="rounded bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-3 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+                  <option value="الرياض">الرياض</option>
+                  <option value="جدة">جدة</option>
+                  <option value="الدمام">الدمام</option>
+                  <option value="الخبر">الخبر</option>
+                </select>
+              </label>
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">الحي والشارع</span>
+                <input id="co-street" type="text" required value="حي الياسمين، شارع أنس بن مالك" class="rounded bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-3 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+              </label>
+            </div>
+
+            <label class="inline-flex items-center gap-gutter-sm pt-1 cursor-pointer">
+              <input type="checkbox" checked class="rounded border-light-outline-variant text-light-primary focus:ring-light-primary">
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">المبنى يحتوي على مصعد واسع أو مدخل أرضي لتسهيل إدخال القطع الكبيرة</span>
+            </label>
+          </section>
+
+          <!-- Block 2: Payment Method (Cash on Delivery Only) -->
+          <section class="bg-light-surface-container-low border border-light-outline-variant rounded-lg p-gutter-xl flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">2. طريقة الدفع</h2>
+              <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">عند الاستلام فقط</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+              <button type="button" data-cod-mode="نقداً عند الاستلام" class="cod-mode-btn p-gutter-md rounded-md border-2 border-light-primary bg-light-surface-container-lowest text-right flex items-center gap-gutter-sm transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">payments</span>
+                <div class="flex flex-col">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">نقداً عند الاستلام</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">الدفع كاش لمندوب أركان</span>
+                </div>
+              </button>
+              <button type="button" data-cod-mode="شبكة / مدى عند الاستلام" class="cod-mode-btn p-gutter-md rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-right flex items-center gap-gutter-sm hover:border-light-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[20px] text-light-secondary" aria-hidden="true">point_of_sale</span>
+                <div class="flex flex-col">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">شبكة / مدى عند الاستلام</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">جهاز دفع متنقل مع فريق التركيب</span>
+                </div>
+              </button>
+            </div>
+          </section>
+
+          <button id="btn-place-order" type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full py-4 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change active:scale-95 flex items-center justify-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">check_circle</span>
+            <span id="btn-pay-text" data-design-text-token="label-lg">تأكيد الطلب — 11,350 ر.س</span>
+          </button>
+
+        </form>
+
+        <!-- Left 5 Columns (RTL): Sticky Order Summary -->
+        <aside class="lg:col-span-5 lg:sticky lg:top-28 bg-light-surface-container-low border border-light-outline-variant rounded-lg p-gutter-xl flex flex-col gap-gutter-lg">
+          <h2 class="font-headline text-headline-md text-light-on-surface border-b border-light-outline-variant pb-gutter-sm" data-design-text-token="headline-md">ملخص الطلب</h2>
+
+          <!-- Items List -->
+          <div id="co-items" class="flex flex-col gap-gutter-md"></div>
+
+          <!-- Promo Code -->
+          <div class="flex gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+            <input id="promo-input" type="text" placeholder="كود الخصم (جرّب ARKAN10)" class="flex-1 rounded bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-2.5 font-mono text-mono-sm text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-0">
+            <button id="btn-apply-promo" type="button" class="px-gutter-md py-2.5 rounded border border-light-primary text-light-primary font-label text-label-sm hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">تطبيق</button>
+          </div>
+
+          <!-- Totals Breakdown -->
+          <div class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+            <div class="flex items-center justify-between">
+              <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">المجموع الفرعي</span>
+              <span id="co-subtotal" class="font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">11,350 ر.س</span>
+            </div>
+            <div id="co-discount-row" class="hidden flex items-center justify-between text-light-secondary">
+              <span class="font-body text-body-md" data-design-text-token="body-md">خصم ARKAN10 (10%)</span>
+              <span id="co-discount" class="font-title text-title-md tabular-nums" data-design-text-token="title-md">-0 ر.س</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">التوصيل والتركيب</span>
+              <span class="font-label text-label-lg text-light-secondary" data-design-text-token="label-lg">مجاني</span>
+            </div>
+            <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+              <span class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">الإجمالي النهائي</span>
+              <span id="co-total" class="font-headline text-headline-lg text-light-primary tabular-nums" data-design-text-token="headline-lg">11,350 ر.س</span>
+            </div>
+          </div>
+
+          <!-- Trust Badges -->
+          <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+            <div class="flex items-center gap-1.5">
+              <span class="material-symbols-outlined text-[16px] text-light-secondary" aria-hidden="true">verified</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">ضمان 10 سنوات</span>
+            </div>
+            <div class="flex items-center gap-1.5">
+              <span class="material-symbols-outlined text-[16px] text-light-secondary" aria-hidden="true">autorenew</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">استرجاع خلال 14 يوماً</span>
+            </div>
+          </div>
+        </aside>
+
+      </div>
+
+      <!-- ORDER CONFIRMATION STATE -->
+      <div id="order-confirmed" class="hidden max-w-2xl mx-auto bg-light-surface-container-low border border-light-outline-variant rounded-lg p-gutter-xl lg:p-12 text-center flex flex-col items-center gap-gutter-md checkout-enter">
+        <div class="w-16 h-16 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-[32px]" aria-hidden="true">check_circle</span>
+        </div>
+        <span class="font-mono text-mono-sm text-light-secondary" data-design-text-token="mono-sm">ORDER #ARK-2026-8419</span>
+        <h2 class="font-display text-display-md-mobile lg:text-display-md text-light-on-surface" data-design-text-token="display-md">تم تأكيد طلبك بنجاح</h2>
+        <p id="confirmed-summary" class="font-body text-body-lg text-light-on-surface-variant max-w-md text-pretty" data-design-text-token="body-lg">
+          سيصل فريق أركان للتوصيل والتركيب في الموعد المحدد، وتم إرسال الفاتورة إلى بريدك الإلكتروني.
+        </p>
+        <div class="flex flex-wrap justify-center gap-gutter-md pt-gutter-sm">
+          <a href="../home/Home.html" class="px-gutter-xl py-3.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">العودة إلى الرئيسية</a>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+</div>
+
+<!-- TOAST -->
+<div id="toast" role="status" aria-live="polite" class="hidden fixed bottom-6 right-6 z-50 bg-light-inverse-surface text-light-inverse-on-surface px-gutter-lg py-3 rounded-md flex items-center gap-gutter-sm">
+  <span class="material-symbols-outlined text-[18px] text-light-secondary-container" aria-hidden="true">check_circle</span>
+  <span id="toast-msg" class="font-label text-label-lg"></span>
+</div>
+
+<script data-stitch-original-script="036577f04a19c144===../../images/prod_sofa_boucle.jpg|||25819ee188d28b34===../../images/prod_chair_walnut.jpg">
+(function () {
+  let items = [
+    { id: 'sofa-boucle', title: 'أريكة سديم البوكليه', finish: 'كريمي طبيعي • ثلاثية', price: 8900, qty: 1, image: 'https://lh3.googleusercontent.com/aida/ALJJyrB5IsrEetwpHQAJ1ZavqtfRR7JTxerwE9jcH2WOoN54FFtYovCc99CXVja3GYegTs7tL-SytNg47RYmKMAJbS4AWja9w36IwkG2sx3G4IYhUlrmnwMoh68_IGlVop97NDNl9moMqRANVe6XYVcB763bdwXlQTxBxvMdWdPOD1dtr8yAbZHRjVovcYAzqDeSKnduZJgvD3MrdkaENvHPIpdtGZhDIA6W3gFwBpWKB1mimzoBLq4PzW6ABoGi' },
+    { id: 'chair-walnut', title: 'كرسي نجد من خشب الجوز', finish: 'جوز أمريكي', price: 2450, qty: 1, image: 'https://lh3.googleusercontent.com/aida/ALJJyrCzmrocLRUhjZdmirv8Eud58afKozrhAvJzkoIHD11EX081N7mWVEj_0xw33AOZDswLt7G4VCJ8QZXtZH6LbFEzE3PSIBSfRFZVy-TFQVNuhJr2ioELbSDoJDaoIUopXBXPUtEI5lc87pEjVwG2Yuhmtz6ErmQidXGv5_BDYNUOV-rXMt7Yx2po_HOQAIzv3Kh2Tdu3mu2Ac2SOtwL8Pl1zxG2dPDRy3hoVRK_Fz3vWAu0fY-8kbluIUjUnpA' }
+  ];
+  let discountRate = 0;
+  let selectedCodMode = 'نقداً عند الاستلام';
+
+  function formatPrice(v) {
+    return Math.round(v).toLocaleString('en-US') + ' ر.س';
+  }
+
+  let toastTimer = null;
+  function showToast(msg) {
+    const t = document.getElementById('toast');
+    document.getElementById('toast-msg').textContent = msg;
+    t.classList.remove('hidden');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => t.classList.add('hidden'), 2600);
+  }
+
+  function renderSummary() {
+    const container = document.getElementById('co-items');
+    container.innerHTML = items.map((item, idx) => `
+      <div class="flex gap-gutter-md p-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant items-center">
+        <img src="${item.image}" alt="${item.title}" class="w-16 h-16 rounded object-cover shrink-0 bg-light-surface-container" />
+        <div class="flex-1 min-w-0 flex flex-col gap-0.5">
+          <h3 class="font-title text-title-md text-light-on-surface truncate">${item.title}</h3>
+          <span class="font-body text-body-sm text-light-on-surface-variant">${item.finish}</span>
+          <div class="flex items-center justify-between pt-1">
+            <div class="inline-flex items-center border border-light-outline-variant rounded">
+              <button type="button" data-dec="${idx}" class="w-6 h-6 flex items-center justify-center hover:bg-light-surface-container">
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">remove</span>
+              </button>
+              <span class="px-2 font-mono text-mono-sm tabular-nums">${item.qty}</span>
+              <button type="button" data-inc="${idx}" class="w-6 h-6 flex items-center justify-center hover:bg-light-surface-container">
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">add</span>
+              </button>
+            </div>
+            <span class="font-title text-title-md text-light-primary tabular-nums">${formatPrice(item.price * item.qty)}</span>
+          </div>
+        </div>
+      </div>
+    `).join('');
+
+    const subtotal = items.reduce((s, i) => s + i.price * i.qty, 0);
+    const discount = subtotal * discountRate;
+    const total = subtotal - discount;
+
+    document.getElementById('co-subtotal').textContent = formatPrice(subtotal);
+    document.getElementById('co-discount').textContent = '-' + formatPrice(discount);
+    document.getElementById('co-discount-row').classList.toggle('hidden', discountRate === 0);
+    document.getElementById('co-total').textContent = formatPrice(total);
+    document.getElementById('btn-pay-text').textContent = `تأكيد الطلب — ${formatPrice(total)}`;
+  }
+
+  document.getElementById('co-items').addEventListener('click', (e) => {
+    const inc = e.target.closest('[data-inc]');
+    const dec = e.target.closest('[data-dec]');
+    if (inc) {
+      items[Number(inc.dataset.inc)].qty += 1;
+      renderSummary();
+    } else if (dec) {
+      const idx = Number(dec.dataset.dec);
+      if (items[idx].qty > 1) items[idx].qty -= 1;
+      renderSummary();
+    }
+  });
+
+  // Promo Code
+  document.getElementById('btn-apply-promo').addEventListener('click', () => {
+    const code = document.getElementById('promo-input').value.trim().toUpperCase();
+    if (code === 'ARKAN10') {
+      discountRate = 0.10;
+      renderSummary();
+      showToast('تم تفعيل خصم 10% بنجاح');
+    } else {
+      showToast('كود الخصم غير صالح — جرّب ARKAN10');
+    }
+  });
+
+  // Address Type Chips
+  document.querySelectorAll('.addr-chip').forEach(chip => {
+    chip.addEventListener('click', () => {
+      document.querySelectorAll('.addr-chip').forEach(c => {
+        const active = c === chip;
+        c.setAttribute('aria-pressed', active ? 'true' : 'false');
+        c.className = active
+          ? 'addr-chip px-gutter-md py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors duration-state-change'
+          : 'addr-chip px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-sm hover:border-light-primary transition-colors duration-state-change';
+      });
+    });
+  });
+
+  // Cash on Delivery Mode Selection
+  document.querySelectorAll('.cod-mode-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      selectedCodMode = btn.dataset.codMode;
+      document.querySelectorAll('.cod-mode-btn').forEach(b => {
+        const active = b === btn;
+        b.className = active
+          ? 'cod-mode-btn p-gutter-md rounded-md border-2 border-light-primary bg-light-surface-container-lowest text-right flex items-center gap-gutter-sm transition-colors duration-state-change'
+          : 'cod-mode-btn p-gutter-md rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-right flex items-center gap-gutter-sm hover:border-light-primary transition-colors duration-state-change';
+      });
+    });
+  });
+
+  // Submit Order
+  document.getElementById('checkout-form').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const city = document.getElementById('co-city').value;
+    document.getElementById('checkout-grid').classList.add('hidden');
+    document.getElementById('confirmed-summary').textContent =
+      `سيصل فريق أركان للتوصيل والتركيب إلى ${city}، وسيتم الدفع (${selectedCodMode}) عند الاستلام.`;
+    document.getElementById('order-confirmed').classList.remove('hidden');
+    const step3 = document.getElementById('step-3-badge');
+    step3.classList.remove('bg-light-surface-container-highest', 'text-light-on-surface-variant');
+    step3.classList.add('bg-light-primary', 'text-light-on-primary');
+  });
+
+  renderSummary();
+})();
+</script>
+
+
+
+</body></html>
